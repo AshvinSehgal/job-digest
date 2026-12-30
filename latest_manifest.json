@@ -8,43 +8,38 @@
   {
     "url": "https://jobs.apple.com/en-us/search?search=software%20engineer",
     "ok": true,
-    "chars": 30580,
-    "job_links": 1
+    "chars": 30557,
+    "job_links": 0
   },
   {
     "url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&target_level=EARLY",
     "ok": true,
-    "chars": 24879,
+    "chars": 24186,
     "job_links": 0
   },
   {
     "url": "https://www.amazon.jobs/en/search?base_query=software+engineer&category[]=software-development",
     "ok": true,
-    "chars": 6944,
-    "job_links": 5
+    "chars": 7010,
+    "job_links": 6
   },
   {
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=new%20grad",
     "ok": true,
-    "chars": 7082,
-    "job_links": 18
+    "chars": 7098,
+    "job_links": 17
   },
   {
     "url": "https://careers.salesforce.com/en/jobs/?search=software+engineer",
     "ok": true,
-    "chars": 18522,
+    "chars": 18546,
     "job_links": 11
   },
   {
     "url": "https://careers.adobe.com/us/en/search-results?keywords=software%20engineer",
     "ok": true,
-    "chars": 22880,
+    "chars": 23077,
     "job_links": 9
-  },
-  {
-    "url": "https://www.metacareers.com/jobs",
-    "ok": false,
-    "error": "empty page"
   },
   {
     "url": "https://jobs.cisco.com/jobs/SearchJobs/software%20engineer",
@@ -53,22 +48,21 @@
     "job_links": 2
   },
   {
-    "url": "https://careers.qualcomm.com/careers?query=software%20engineer",
-    "ok": true,
-    "chars": 203605,
-    "job_links": 2
+    "url": "https://www.metacareers.com/jobs",
+    "ok": false,
+    "error": "empty page"
   },
   {
-    "url": "https://careers.snowflake.com/us/en/search-results?keywords=software%20engineer",
+    "url": "https://careers.qualcomm.com/careers?query=software%20engineer",
     "ok": true,
-    "chars": 15519,
-    "job_links": 4
+    "chars": 204807,
+    "job_links": 2
   },
   {
     "url": "https://www.databricks.com/company/careers/open-positions",
     "ok": true,
-    "chars": 148488,
-    "job_links": 65
+    "chars": 147516,
+    "job_links": 64
   },
   {
     "url": "https://www.palantir.com/careers/",
@@ -77,10 +71,10 @@
     "job_links": 8
   },
   {
-    "url": "https://www.uber.com/us/en/careers/list/?query=software%20engineer",
+    "url": "https://careers.snowflake.com/us/en/search-results?keywords=software%20engineer",
     "ok": true,
-    "chars": 2844,
-    "job_links": 0
+    "chars": 15031,
+    "job_links": 5
   },
   {
     "url": "https://stripe.com/jobs/search?query=software%20engineer",
@@ -89,27 +83,27 @@
     "job_links": 16
   },
   {
+    "url": "https://www.uber.com/us/en/careers/list/?query=software%20engineer",
+    "ok": true,
+    "chars": 2847,
+    "job_links": 0
+  },
+  {
+    "url": "https://careers.airbnb.com/positions/",
+    "ok": true,
+    "chars": 9933,
+    "job_links": 1
+  },
+  {
     "url": "https://jobs.netflix.com/search?q=software%20engineer",
     "ok": true,
     "chars": 14965,
     "job_links": 0
   },
   {
-    "url": "https://careers.airbnb.com/positions/",
-    "ok": true,
-    "chars": 9959,
-    "job_links": 1
-  },
-  {
-    "url": "https://lifeattiktok.com/search?keyword=software%20engineer",
-    "ok": true,
-    "chars": 5148,
-    "job_links": 10
-  },
-  {
     "url": "https://careers.linkedin.com/",
     "ok": true,
-    "chars": 10792,
+    "chars": 11163,
     "job_links": 1
   },
   {
@@ -119,10 +113,16 @@
     "job_links": 6
   },
   {
-    "url": "https://jobs.lever.co/mistral",
+    "url": "https://lifeattiktok.com/search?keyword=software%20engineer",
     "ok": true,
-    "chars": 132,
-    "job_links": 0
+    "chars": 5146,
+    "job_links": 10
+  },
+  {
+    "url": "https://www.anthropic.com/jobs",
+    "ok": true,
+    "chars": 110069,
+    "job_links": 148
   },
   {
     "url": "https://deepmind.google/about/careers/",
@@ -131,10 +131,10 @@
     "job_links": 2
   },
   {
-    "url": "https://www.anthropic.com/jobs",
+    "url": "https://jobs.lever.co/mistral",
     "ok": true,
-    "chars": 110358,
-    "job_links": 148
+    "chars": 132,
+    "job_links": 0
   },
   {
     "url": "https://job-boards.greenhouse.io/xai",
@@ -157,7 +157,7 @@
   {
     "url": "https://jobs.ashbyhq.com/langchain",
     "ok": true,
-    "chars": 18476,
+    "chars": 18479,
     "job_links": 25
   },
   {
@@ -167,21 +167,21 @@
     "job_links": 12
   },
   {
-    "url": "https://openai.com/careers/search/",
-    "ok": true,
-    "chars": 220979,
-    "job_links": 380
-  },
-  {
     "url": "https://jobs.ashbyhq.com/openai",
     "ok": true,
-    "chars": 167499,
+    "chars": 167677,
     "job_links": 350
+  },
+  {
+    "url": "https://openai.com/careers/search/",
+    "ok": true,
+    "chars": 221196,
+    "job_links": 380
   },
   {
     "url": "https://jobs.ashbyhq.com/harvey",
     "ok": true,
-    "chars": 53265,
+    "chars": 52547,
     "job_links": 16
   },
   {
@@ -199,7 +199,7 @@
   {
     "url": "https://jobs.ashbyhq.com/ande",
     "ok": true,
-    "chars": 2857,
+    "chars": 2875,
     "job_links": 2
   },
   {
@@ -209,69 +209,69 @@
     "job_links": 1
   },
   {
-    "url": "https://job-boards.greenhouse.io/graphonai",
-    "ok": true,
-    "chars": 71,
-    "job_links": 0
-  },
-  {
     "url": "https://jobs.lever.co/palantir",
     "ok": true,
     "chars": 52385,
     "job_links": 146
   },
   {
+    "url": "https://job-boards.greenhouse.io/graphonai",
+    "ok": true,
+    "chars": 71,
+    "job_links": 0
+  },
+  {
     "url": "https://www.workatastartup.com/jobs",
     "ok": true,
-    "chars": 12158,
-    "job_links": 15
+    "chars": 11834,
+    "job_links": 17
   },
   {
     "url": "https://www.ycombinator.com/jobs/role/software-engineer",
     "ok": true,
-    "chars": 34486,
-    "job_links": 29
+    "chars": 33720,
+    "job_links": 28
   },
   {
     "url": "https://jobs.a16z.com/jobs",
     "ok": true,
-    "chars": 10546,
-    "job_links": 4
+    "chars": 10811,
+    "job_links": 6
   },
   {
     "url": "https://jobs.sequoiacap.com/jobs",
     "ok": true,
-    "chars": 40511,
-    "job_links": 6
-  },
-  {
-    "url": "https://jobs.signalfire.com/jobs",
-    "ok": true,
-    "chars": 10074,
-    "job_links": 3
+    "chars": 115486,
+    "job_links": 14
   },
   {
     "url": "https://jobs.khoslaventures.com/jobs",
     "ok": true,
-    "chars": 11438,
-    "job_links": 5
+    "chars": 11259,
+    "job_links": 3
+  },
+  {
+    "url": "https://jobs.signalfire.com/jobs",
+    "ok": true,
+    "chars": 10084,
+    "job_links": 3
   },
   {
     "url": "https://wellfound.com/role/software-engineer",
     "ok": true,
-    "chars": 30513,
-    "job_links": 48
+    "chars": 30429,
+    "job_links": 47
   },
   {
     "url": "https://simplify.jobs/jobs?query=new%20grad%20software%20engineer",
     "ok": true,
-    "chars": 4993,
+    "chars": 4995,
     "job_links": 0
   },
   {
     "url": "https://builtin.com/jobs/dev-engineering",
     "ok": true,
-    "chars": 84442,
+    "chars": 84422,
     "job_links": 45
   },
   {
@@ -282,14 +282,26 @@
   {
     "url": "https://jobright.ai/jobs/search?value=software%20engineer%20new%20grad",
     "ok": true,
-    "chars": 272,
+    "chars": 238,
     "job_links": 0
   },
   {
     "url": "https://hiring.cafe/",
     "ok": true,
-    "chars": 39286,
+    "chars": 37055,
     "job_links": 2
+  },
+  {
+    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
+    "ok": true,
+    "chars": 491776,
+    "job_links": 34
+  },
+  {
+    "url": "https://www.ai-jobs.net/",
+    "ok": true,
+    "chars": 51408,
+    "job_links": 38
   },
   {
     "url": "https://news.ycombinator.com/jobs",
@@ -298,45 +310,33 @@
     "job_links": 18
   },
   {
-    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
-    "ok": true,
-    "chars": 490601,
-    "job_links": 35
-  },
-  {
-    "url": "https://www.ai-jobs.net/",
-    "ok": true,
-    "chars": 50716,
-    "job_links": 36
-  },
-  {
     "url": "https://github.com/vanshb03/New-Grad-2027",
     "ok": true,
-    "chars": 444484,
+    "chars": 446441,
     "job_links": 5
   },
   {
-    "url": "https://www.naukri.com/software-engineer-jobs-in-hyderabad",
+    "url": "https://www.naukri.com/software-engineer-jobs-in-bangalore",
     "ok": true,
-    "chars": 40563,
+    "chars": 37507,
     "job_links": 71
   },
   {
     "url": "https://www.naukri.com/software-engineer-jobs-in-gurgaon",
     "ok": true,
-    "chars": 35324,
+    "chars": 35536,
     "job_links": 81
   },
   {
     "url": "https://www.naukri.com/software-engineer-jobs-in-noida",
     "ok": true,
-    "chars": 35453,
+    "chars": 41674,
     "job_links": 81
   },
   {
-    "url": "https://www.naukri.com/software-engineer-jobs-in-bangalore",
+    "url": "https://www.naukri.com/software-engineer-jobs-in-hyderabad",
     "ok": true,
-    "chars": 37172,
+    "chars": 37571,
     "job_links": 71
   },
   {
@@ -348,14 +348,14 @@
   {
     "url": "https://www.instahyre.com/search-jobs/",
     "ok": true,
-    "chars": 27493,
+    "chars": 27398,
     "job_links": 1
   },
   {
     "url": "https://hirist.tech/",
     "ok": true,
-    "chars": 9117,
-    "job_links": 9
+    "chars": 31588,
+    "job_links": 21
   },
   {
     "url": "https://careers.razorpay.com/",
@@ -363,22 +363,16 @@
     "error": "Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_crawler_strategy.py):"
   },
   {
-    "url": "https://www.foundit.in/srp/results?query=software+engineer",
-    "ok": true,
-    "chars": 8254,
-    "job_links": 2
-  },
-  {
     "url": "https://wellfound.com/location/india",
     "ok": true,
-    "chars": 29771,
-    "job_links": 32
+    "chars": 30258,
+    "job_links": 35
   },
   {
-    "url": "https://www.postman.com/company/careers/",
+    "url": "https://www.foundit.in/srp/results?query=software+engineer",
     "ok": true,
-    "chars": 10096,
-    "job_links": 1
+    "chars": 8367,
+    "job_links": 2
   },
   {
     "url": "https://in.indeed.com/jobs?q=software+engineer&l=Bengaluru",
@@ -386,10 +380,10 @@
     "error": "Blocked by anti-bot protection: Cloudflare JS challenge"
   },
   {
-    "url": "https://careers.swiggy.com/",
+    "url": "https://www.postman.com/company/careers/",
     "ok": true,
-    "chars": 3202,
-    "job_links": 0
+    "chars": 10096,
+    "job_links": 1
   },
   {
     "url": "https://www.flipkartcareers.com/",
@@ -401,6 +395,12 @@
     "url": "https://careers.phonepe.com/",
     "ok": false,
     "error": "Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_crawler_strategy.py):"
+  },
+  {
+    "url": "https://careers.swiggy.com/",
+    "ok": true,
+    "chars": 3202,
+    "job_links": 0
   },
   {
     "url": "https://careers.cred.club/",
@@ -428,7 +428,7 @@
   {
     "url": "https://www.freshworks.com/company/careers/",
     "ok": true,
-    "chars": 13071,
+    "chars": 13062,
     "job_links": 2
   },
   {
@@ -438,26 +438,26 @@
     "job_links": 21
   },
   {
-    "url": "https://landing.jobs/jobs?q=software+engineer",
-    "ok": false,
-    "error": "Blocked by anti-bot protection: Cloudflare JS challenge"
-  },
-  {
     "url": "https://berlinstartupjobs.com/engineering/",
     "ok": true,
     "chars": 33922,
     "job_links": 28
   },
   {
+    "url": "https://landing.jobs/jobs?q=software+engineer",
+    "ok": false,
+    "error": "Blocked by anti-bot protection: Cloudflare JS challenge"
+  },
+  {
     "url": "https://www.eurotechjobs.com/",
     "ok": true,
-    "chars": 35996,
-    "job_links": 11
+    "chars": 38066,
+    "job_links": 10
   },
   {
     "url": "https://jobs.lever.co/meesho",
     "ok": true,
-    "chars": 15387,
+    "chars": 15242,
     "job_links": 10
   }
 ]
