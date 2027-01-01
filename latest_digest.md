@@ -1,5 +1,5 @@
-<!-- scraped 2026-12-31 03:30 local, 71/78 pages ok -->
-# Job scrape digest 2026-12-31
+<!-- scraped 2027-01-01 03:30 local, 71/78 pages ok -->
+# Job scrape digest 2027-01-01
 
 
 ## careers.microsoft.com
@@ -13,7 +13,7 @@ https://careers.microsoft.com/v2/global/en/search?q=software%20engineer&exp=Stud
 ## jobs.apple.com
 https://jobs.apple.com/en-us/search?search=software%20engineer
 
-- [SoC Physical Design Engineer (M, F, D)](https://jobs.apple.com/en-us/details/200703391-1731/soc-physical-design-engineer-m-f-d?team=HRDWR)
+- no job-looking links found (open pages/ file to check)
 
 ## www.google.com
 https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&target_level=EARLY
@@ -55,7 +55,6 @@ https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=new%20grad
 https://careers.salesforce.com/en/jobs/?search=software+engineer
 
 - [Software Engineering SMTS](https://www.salesforce.com/company/careers/jobs/JR357622/software-engineering-smts/)
-- [Software Engineer SMTS](https://www.salesforce.com/company/careers/jobs/JR373274/software-engineer-smts/)
 - [Software Engineering LMTS - Backend Distributed Systems](https://www.salesforce.com/company/careers/jobs/JR338174/software-engineering-lmts-backend-distributed-systems/)
 - [Software Engineer SSR - Software Engineer — AI, Automation & Data](https://www.salesforce.com/company/careers/jobs/JR364275/software-engineer-ssr-software-engineer-ai-automation-data/)
 - [Software Engineer Junior — AI, Automation & Data](https://www.salesforce.com/company/careers/jobs/JR364628/software-engineer-junior-ai-automation-data/)
@@ -65,6 +64,8 @@ https://careers.salesforce.com/en/jobs/?search=software+engineer
 - [Software Engineering MTS](https://www.salesforce.com/company/careers/jobs/JR370081/software-engineering-mts/)
 - [Lead Software Engineer, AI Labs (Product and Customer Facing)](https://www.salesforce.com/company/careers/jobs/JR364943/lead-software-engineer-ai-labs-product-and-customer-facing/)
 - [Software Engineering PMTS](https://www.salesforce.com/company/careers/jobs/JR370329/software-engineering-pmts/)
+- [Software Engineering Architect](https://www.salesforce.com/company/careers/jobs/JR370610/software-engineering-architect/)
+- [Software Engineering LMTS](https://www.salesforce.com/company/careers/jobs/JR370456/software-engineering-lmts/)
 
 ## careers.adobe.com
 https://careers.adobe.com/us/en/search-results?keywords=software%20engineer
@@ -72,10 +73,10 @@ https://careers.adobe.com/us/en/search-results?keywords=software%20engineer
 - [AI & Hiring Experience](https://careers.adobe.com/us/en/ai-and-your-hiring-experience)
 - [Engineering and Product](https://careers.adobe.com/us/en/c/engineering-and-product-jobs)
 - [University](https://careers.adobe.com/us/en/university)
+- [Software Development Engineer 3](https://careers.adobe.com/us/en/job/R173715/Software-Development-Engineer-3)
+- [Software Development Engineer 3](https://careers.adobe.com/us/en/job/R173673/Software-Development-Engineer-3)
 - [Software Developer Engineer 3/4](https://careers.adobe.com/us/en/job/R164352/Software-Developer-Engineer-3-4)
 - [Software Development Engineer 4](https://careers.adobe.com/us/en/job/R171262/Software-Development-Engineer-4)
-- [Software Development Engineer 3](https://careers.adobe.com/us/en/job/R173673/Software-Development-Engineer-3)
-- [Software Development Engineer 3](https://careers.adobe.com/us/en/job/R173715/Software-Development-Engineer-3)
 - [Genuine software](https://www.adobe.com/genuine.html)
 - [Adobe Developer](https://developer.adobe.com/)
 
@@ -84,12 +85,6 @@ https://jobs.cisco.com/jobs/SearchJobs/software%20engineer
 
 - [AI at work](https://careers.cisco.com/global/en/ai-and-innovation)
 - [Product and Engineering](https://careers.cisco.com/global/en/c/product-and-engineering-jobs)
-
-## careers.qualcomm.com
-https://careers.qualcomm.com/careers?query=software%20engineer
-
-- [Use of AI in the Application Process](https://qualcomm.com/site/privacy/ai-in-the-application-process)
-- [Powered by eightfold.ai #WhatsNextForYou](https://eightfold.ai)
 
 ## www.databricks.com
 https://www.databricks.com/company/careers/open-positions
@@ -113,7 +108,6 @@ https://www.databricks.com/company/careers/open-positions
 - [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)Remote - Sweden](https://www.databricks.com/company/careers/field-engineering---other/lead-solutions-architect---generative-ai-emea-emerging-dnb-8892968002)
 - [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)Amsterdam, Netherlands](https://www.databricks.com/company/careers/field-engineering---other/lead-solutions-architect---generative-ai-emea-emerging-dnb-8892965002)
 - [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)Remote - United Kingdom](https://www.databricks.com/company/careers/field-engineering---other/lead-solutions-architect---generative-ai-emea-emerging-dnb-8403943002)
-- [Solutions EngineerChicago, Illinois](https://www.databricks.com/company/careers/field-engineering---fe-direct-enterprise/solutions-engineer-8886944002)
 - [Specialist Solutions Architect - AI/MLMumbai, India](https://www.databricks.com/company/careers/field-engineering---other/specialist-solutions-architect---ai-ml-8593505002)
 - [Specialist Solutions Architect - AI/MLBengaluru, India](https://www.databricks.com/company/careers/field-engineering---other/specialist-solutions-architect---ai-ml-8585164002)
 - [Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences)United States](https://www.databricks.com/company/careers/field-engineering---fe-direct-regulated/specialist-solutions-architect---ai-ml-healthcare--life-sciences-8717331002)
@@ -159,14 +153,11 @@ https://www.databricks.com/company/careers/open-positions
 - [AI Blog](https://www.databricks.com/blog/category/databricks-ai)
 - [Apache Software Foundation](https://www.apache.org/)
 
-## careers.snowflake.com
-https://careers.snowflake.com/us/en/search-results?keywords=software%20engineer
+## careers.qualcomm.com
+https://careers.qualcomm.com/careers?query=software%20engineer
 
-- [GenSWE](https://careers.snowflake.com/us/en/generalsoftwareengineeringprogram)
-- [Software Engineer](https://careers.snowflake.com/us/en/job/SNCOUSA6C824EA783549DB8C6041E6E3D1E5BCEXTERNALENUSE56587DCDC4643E5A93E94D479FDB754/Software-Engineer)
-- [Software Development Engineer](https://careers.snowflake.com/us/en/job/SNCOUS255C7F2CCC984A5F9D0BDE18028FA29AEXTERNALENUS50618CB1BD344B5B99B1DD51A4A3C457/Software-Development-Engineer)
-- [Senio Software Engineer](https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14/Senio-Software-Engineer)
-- [Candidate AI Notice](https://careers.snowflake.com/us/en/candidate-ai-notice)
+- [Use of AI in the Application Process](https://qualcomm.com/site/privacy/ai-in-the-application-process)
+- [Powered by eightfold.ai #WhatsNextForYou](https://eightfold.ai)
 
 ## www.palantir.com
 https://www.palantir.com/careers/
@@ -179,6 +170,15 @@ https://www.palantir.com/careers/
 - [UATX InterviewAlex Karp speaks with students at University of Austin↳ Watch Now](https://www.youtube.com/watch?t=3481s&v=QdqHf71Tep0)
 - [Semester at PalantirDr. Karp Interviews Palantir University Fellows↳ Watch Now](https://www.youtube.com/watch?t=14s&v=qt26zeTPTPY)
 - [Palantir Developers](https://www.youtube.com/channel/UCQRc3PMlCsoodxbR4IsglKQ)
+
+## careers.snowflake.com
+https://careers.snowflake.com/us/en/search-results?keywords=software%20engineer
+
+- [GenSWE](https://careers.snowflake.com/us/en/generalsoftwareengineeringprogram)
+- [Software Engineer](https://careers.snowflake.com/us/en/job/SNCOUSA6C824EA783549DB8C6041E6E3D1E5BCEXTERNALENUSE56587DCDC4643E5A93E94D479FDB754/Software-Engineer)
+- [Software Development Engineer](https://careers.snowflake.com/us/en/job/SNCOUS255C7F2CCC984A5F9D0BDE18028FA29AEXTERNALENUS50618CB1BD344B5B99B1DD51A4A3C457/Software-Development-Engineer)
+- [Senio Software Engineer](https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14/Senio-Software-Engineer)
+- [Candidate AI Notice](https://careers.snowflake.com/us/en/candidate-ai-notice)
 
 ## www.uber.com
 https://www.uber.com/us/en/careers/list/?query=software%20engineer
@@ -205,20 +205,30 @@ https://stripe.com/jobs/search?query=software%20engineer
 - [AI companies](https://stripe.com/use-cases/ai)
 - [Developer blog](https://stripe.dev/)
 
-## jobs.netflix.com
-https://jobs.netflix.com/search?q=software%20engineer
-
-- no job-looking links found (open pages/ file to check)
-
 ## careers.airbnb.com
 https://careers.airbnb.com/positions/
 
 - [Connect Engineering Apprenticeship](https://careers.airbnb.com/connect-engineering-apprenticeship/)
 
+## jobs.netflix.com
+https://jobs.netflix.com/search?q=software%20engineer
+
+- no job-looking links found (open pages/ file to check)
+
 ## careers.linkedin.com
 https://careers.linkedin.com/
 
 - [Engineering](https://careers.linkedin.com/Teams/Engineering)
+
+## jobs.bytedance.com
+https://jobs.bytedance.com/en/position?keywords=software%20engineer
+
+- [Backend Software Engineer - PlatformsTechnologySan JoseRegular](https://joinbytedance.com/search/7617931526848104757)
+- [Software Engineer- Metadata StorageTechnologySan JoseRegular](https://joinbytedance.com/search/7408646501163354419)
+- [Backend Software Engineer - PlatformsTechnologyNew YorkRegular](https://joinbytedance.com/search/7623141073093511429)
+- [Backend Software Engineer - Data Management SuiteTechnologySingaporeRegular](https://joinbytedance.com/search/7385557673204402483)
+- [Fullstack Software Engineer - Global PaymentTechnology - FrontendJakartaRegular](https://joinbytedance.com/search/7710187250387454261)
+- [Early Careers FAQ](https://joinbytedance.com/earlycareers/faq)
 
 ## lifeattiktok.com
 https://lifeattiktok.com/search?keyword=software%20engineer
@@ -234,15 +244,10 @@ https://lifeattiktok.com/search?keyword=software%20engineer
 - [Backend Software Engineer - (Data Management Suite)SingaporeR&DRegular](https://lifeattiktok.com/search/7424044406841805106)
 - [TikTok for Developers](https://developers.tiktok.com?lang=en)
 
-## jobs.bytedance.com
-https://jobs.bytedance.com/en/position?keywords=software%20engineer
+## jobs.lever.co
+https://jobs.lever.co/mistral
 
-- [Backend Software Engineer - PlatformsTechnologySan JoseRegular](https://joinbytedance.com/search/7617931526848104757)
-- [Software Engineer- Metadata StorageTechnologySan JoseRegular](https://joinbytedance.com/search/7408646501163354419)
-- [Backend Software Engineer - PlatformsTechnologyNew YorkRegular](https://joinbytedance.com/search/7623141073093511429)
-- [Backend Software Engineer - Data Management SuiteTechnologySingaporeRegular](https://joinbytedance.com/search/7385557673204402483)
-- [Fullstack Software Engineer - Global PaymentTechnology - FrontendJakartaRegular](https://joinbytedance.com/search/7710187250387454261)
-- [Early Careers FAQ](https://joinbytedance.com/earlycareers/faq)
+- no job-looking links found (open pages/ file to check)
 
 ## www.anthropic.com
 https://www.anthropic.com/jobs
@@ -334,13 +339,13 @@ https://deepmind.google/about/careers/
 - [National Partnerships for AI](https://deepmind.google/national-partnerships-for-ai/)
 - [Google AI Studio](https://aistudio.google.com/)
 
-## jobs.lever.co
-https://jobs.lever.co/mistral
+## job-boards.greenhouse.io
+https://job-boards.greenhouse.io/xai
 
 - no job-looking links found (open pages/ file to check)
 
-## job-boards.greenhouse.io
-https://job-boards.greenhouse.io/xai
+## apply.workable.com
+https://apply.workable.com/huggingface/
 
 - no job-looking links found (open pages/ file to check)
 
@@ -358,95 +363,6 @@ https://cohere.com/careers
 - [Aya ModelsMultilingual AI at scale](https://cohere.com/research/aya)
 - [Sovereign AI](https://cohere.com/blog/tag/sovereign-ai)
 - [Enterprise AI](https://cohere.com/blog/tag/enterprise-ai)
-
-## apply.workable.com
-https://apply.workable.com/huggingface/
-
-- no job-looking links found (open pages/ file to check)
-
-## openai.com
-https://openai.com/careers/search/
-
-- [AI Systems Engineer, Codex AgentsCodex - Engineering3 locations](https://openai.com/careers/ai-systems-engineer-codex-agents-san-francisco/)
-- [Analog Design Engineer, AI for Chip DesignHardwareSan Francisco](https://openai.com/careers/analog-design-engineer-ai-for-chip-design-san-francisco/)
-- [Android Engineer, Applied Foundations Applied AI EngineeringSan Francisco](https://openai.com/careers/android-engineer-applied-foundations-san-francisco/)
-- [Android Engineer, ChatGPT Library TeamApplied AI EngineeringSeattle](https://openai.com/careers/android-engineer-chatgpt-library-team-seattle/)
-- [Android Engineer, GrowthApplied AI EngineeringSan Francisco](https://openai.com/careers/android-engineer-growth-san-francisco/)
-- [Android Engineer, Plugin Developer PlatformApplied AI EngineeringSan Francisco](https://openai.com/careers/android-engineer-plugin-developer-platform-san-francisco/)
-- [Applied AI ArchitectTechnical SuccessSingapore](https://openai.com/careers/applied-ai-architect-singapore/)
-- [Applied AI ArchitectTechnical Success3 locations](https://openai.com/careers/applied-ai-architect-delhi-india/)
-- [Applied AI ArchitectTechnical SuccessNew York City](https://openai.com/careers/applied-ai-architect-new-york-city/)
-- [Applied AI ArchitectTechnical SuccessSydney, Australia](https://openai.com/careers/applied-ai-architect-sydney-australia/)
-- [Applied AI ArchitectTechnical SuccessUS - Remote](https://openai.com/careers/applied-ai-architect-us-remote/)
-- [Applied AI ArchitectTechnical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-architect-seoul-south-korea/)
-- [Applied AI Architect (Brazil)Technical SuccessSão Paulo](https://openai.com/careers/applied-ai-architect-(brazil)-sao-paulo/)
-- [Applied AI Architect, CyberTechnical Success](https://openai.com/careers/applied-ai-architect-cyber-vancouver/)
-- [Applied AI Architect, CyberTechnical Success5 locations](https://openai.com/careers/applied-ai-architect-cyber-dublin-ireland/)
-- [Applied AI Architect, CyberTechnical Success2 locations](https://openai.com/careers/applied-ai-architect-cyber-san-francisco/)
-- [Applied AI Architect, Cyber Healthcare Technical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-cyber-healthcare-san-francisco/)
-- [Applied AI Architect, Cyber | KoreaTechnical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-architect-cyber-or-korea-seoul-south-korea/)
-- [Applied AI Architect, Digital NativesTechnical SuccessDublin, Ireland](https://openai.com/careers/applied-ai-architect-digital-natives-dublin-ireland/)
-- [Applied AI Architect, Digital NativesTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-digital-natives-san-francisco/)
-- [Applied AI Architect, EducationTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-architect-education-london-uk/)
-- [Applied AI Architect, GovernmentOpenAI for GovWashington, DC](https://openai.com/careers/applied-ai-architect-government-washington-dc/)
-- [Applied AI Architect, Healthcare & Life SciencesTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-healthcare-and-life-sciences-san-francisco/)
-- [Applied AI Architect, Large EnterpriseTechnical SuccessAmsterdam, Netherlands](https://openai.com/careers/applied-ai-architect-large-enterprise-amsterdam-netherlands/)
-- [Applied AI Architect, Large EnterpriseTechnical SuccessParis, France](https://openai.com/careers/applied-ai-architect-large-enterprise-paris-france/)
-- [Applied AI Architect, Large EnterpriseTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-architect-large-enterprise-london-uk/)
-- [Applied AI Architect, Large EnterpriseTechnical SuccessMunich, Germany](https://openai.com/careers/applied-ai-architect-large-enterprise-munich-germany/)
-- [Applied AI Architect, Large EnterpriseTechnical SuccessStockholm, Sweden](https://openai.com/careers/applied-ai-architect-large-enterprise-stockholm-sweden/)
-- [Applied AI Architect, OpenAI for GovernmentOpenAI for GovLondon, UK](https://openai.com/careers/applied-ai-architect-openai-for-government-london-uk/)
-- [Applied AI Architect, PartnerTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-architect-partner-tokyo-japan/)
-- [Applied AI Architect - TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-architect-tokyo-tokyo-japan/)
-- [Applied AI Architect- West Technical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-west-san-francisco/)
-- [Applied AI Delivery LeadAI SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-delivery-lead-seoul-south-korea/)
-- [Applied AI Delivery LeadTechnical SuccessUS - Remote](https://openai.com/careers/applied-ai-delivery-lead-us-remote/)
-- [Applied AI Delivery LeadTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-delivery-lead-san-francisco/)
-- [Applied AI Delivery Lead - LondonTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-delivery-lead-london-london-uk/)
-- [Applied AI Delivery Lead - Mountain ViewTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-delivery-lead-mountain-view-san-francisco/)
-- [Applied AI Delivery Lead - NYCTechnical SuccessNew York City](https://openai.com/careers/applied-ai-delivery-lead-nyc-new-york-city/)
-- [Applied AI Delivery Lead (Spanish-Speaking) - NYCTechnical SuccessNew York City](https://openai.com/careers/applied-ai-delivery-lead-(spanish-speaking)-nyc-new-york-city/)
-- [Applied AI Delivery Lead (Spanish-Speaking) - San FranciscoTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-delivery-lead-(spanish-speaking)-san-francisco-san-francisco/)
-- [Applied AI Delivery Lead (Spanish-Speaking) - US RemoteTechnical SuccessUS - Remote](https://openai.com/careers/applied-ai-delivery-lead-(spanish-speaking)-us-remote-us-remote/)
-- [Applied AI Delivery Lead, TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-delivery-lead-tokyo-tokyo-japan/)
-- [Applied AI EngineerTechnical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-singapore/)
-- [Applied AI EngineerTechnical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-engineer-seoul-south-korea/)
-- [Applied AI EngineerTechnical SuccessSydney, Australia](https://openai.com/careers/applied-ai-engineer-sydney-australia/)
-- [Applied AI EngineerTechnical Success3 locations](https://openai.com/careers/applied-ai-engineer-delhi-india/)
-- [Applied AI Engineer, API Platform, Digital NativesTechnical SuccessNew York City](https://openai.com/careers/applied-ai-engineer-api-platform-digital-natives-new-york-city/)
-- [Applied AI Engineer, API Platform, Digital NativesTechnical Success2 locations](https://openai.com/careers/applied-ai-engineer-api-platform-digital-natives-san-francisco/)
-- [Applied AI Engineer, Codex Core AgentCodex - Engineering3 locations](https://openai.com/careers/applied-ai-engineer-codex-core-agent-san-francisco/)
-- [Applied AI Engineer, CyberTechnical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-cyber-singapore/)
-- [Applied AI Engineer, Cyber, GovernmentOpenAI for GovWashington, DC](https://openai.com/careers/applied-ai-engineer-cyber-government-washington-dc/)
-- [Applied AI Engineer, Cyber | TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-engineer-cyber-or-tokyo-tokyo-japan/)
-- [Applied AI Engineer, Digital NativesTechnical SuccessSão Paulo](https://openai.com/careers/applied-ai-engineer-digital-natives-sao-paulo/)
-- [Applied AI Engineer, Digital NativesTechnical SuccessMunich, Germany](https://openai.com/careers/applied-ai-engineer-digital-natives-munich-germany/)
-- [Applied AI Engineer, Digital NativesTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-engineer-digital-natives-london-uk/)
-- [Applied AI Engineer, Digital NativesTechnical SuccessParis, France](https://openai.com/careers/applied-ai-engineer-digital-natives-paris-france/)
-- [Applied AI Engineer, EnterpriseTechnical Success4 locations](https://openai.com/careers/applied-ai-engineer-enterprise-san-francisco/)
-- [Applied AI Engineer, Government OpenAI for GovWashington, DC](https://openai.com/careers/applied-ai-engineer-government-washington-dc/)
-- [Applied AI Engineer, Large EnterpriseTechnical SuccessMunich, Germany](https://openai.com/careers/applied-ai-engineer-large-enterprise-munich-germany/)
-- [Applied AI Engineer, Mid-Market EnterpriseTechnical Success3 locations](https://openai.com/careers/applied-ai-engineer-mid-market-enterprise-san-francisco/)
-- [Applied AI Engineer, Mid-Market EnterpriseTechnical Success3 locations](https://openai.com/careers/applied-ai-engineer-mid-market-enterprise-san-francisco-2/)
-- [Applied AI Engineer, PluginsTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-engineer-plugins-london-uk/)
-- [Applied AI Engineer, PluginsTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-engineer-plugins-san-francisco/)
-- [Applied AI Engineer, Sign in with ChatGPTTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-engineer-sign-in-with-chatgpt-san-francisco/)
-- [Applied AI Engineer, StartupsTechnical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-startups-singapore/)
-- [Applied AI Engineer, StartupsTechnical Success2 locations](https://openai.com/careers/applied-ai-engineer-startups-san-francisco/)
-- [Applied AI Engineer, Startups Technical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-engineer-startups-tokyo-japan/)
-- [Applied AI Engineer, Startups (Korean-speaking)Technical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-engineer-startups-(korean-speaking)-seoul-south-korea/)
-- [Applied AI Engineer, Startups (Mandarin-speaking)Technical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-startups-(mandarin-speaking)-singapore/)
-- [Applied AI Engineer - TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-engineer-tokyo-tokyo-japan/)
-- [Applied Data Scientist, Personalization & Machine LearningData ScienceSan Francisco](https://openai.com/careers/applied-data-scientist-personalization-and-machine-learning-san-francisco/)
-- [ASIC Firmware Engineer, ModelingHardwareSan Francisco](https://openai.com/careers/asic-firmware-engineer-modeling-san-francisco/)
-- [Backend Engineer, Consumer DevicesSoftwareSan Francisco](https://openai.com/careers/backend-engineer-consumer-devices-san-francisco/)
-- [Backend Software Engineer, Applied FoundationsApplied AI Engineering2 locations](https://openai.com/careers/backend-software-engineer-applied-foundations-san-francisco/)
-- [Backend Software Engineer, GovApplied AI Engineering3 locations](https://openai.com/careers/backend-software-engineer-gov-washington-dc/)
-- [ChatGPT Performance EngineerApplied AI Engineering4 locations](https://openai.com/careers/chatgpt-performance-engineer-san-francisco/)
-- [Client Platform EngineerSecuritySan Francisco](https://openai.com/careers/client-platform-engineer-san-francisco/)
-- [Component and Product Quality Engineer, InterconnectsHardwareSan Francisco](https://openai.com/careers/component-and-product-quality-engineer-interconnects-san-francisco/)
-- [Compute Electrical Engineer, RoboticsRoboticsSan Francisco](https://openai.com/careers/compute-electrical-engineer-robotics-san-francisco/)
-- [Connectivity Software Engineer, Consumer DevicesSoftwareSan Francisco](https://openai.com/careers/connectivity-software-engineer-consumer-devices-san-francisco/)
 
 ## jobs.ashbyhq.com
 https://jobs.ashbyhq.com/langchain
@@ -630,16 +546,100 @@ https://jobs.ashbyhq.com/odysseyml
 
 - [AI ResidentEngineering • Palo Alto; London; Zurich • Full time](https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d)
 
-## job-boards.greenhouse.io
-https://job-boards.greenhouse.io/graphonai
+## openai.com
+https://openai.com/careers/search/
 
-- no job-looking links found (open pages/ file to check)
+- [AI Systems Engineer, Codex AgentsCodex - Engineering3 locations](https://openai.com/careers/ai-systems-engineer-codex-agents-san-francisco/)
+- [Analog Design Engineer, AI for Chip DesignHardwareSan Francisco](https://openai.com/careers/analog-design-engineer-ai-for-chip-design-san-francisco/)
+- [Android Engineer, Applied Foundations Applied AI EngineeringSan Francisco](https://openai.com/careers/android-engineer-applied-foundations-san-francisco/)
+- [Android Engineer, ChatGPT Library TeamApplied AI EngineeringSeattle](https://openai.com/careers/android-engineer-chatgpt-library-team-seattle/)
+- [Android Engineer, GrowthApplied AI EngineeringSan Francisco](https://openai.com/careers/android-engineer-growth-san-francisco/)
+- [Android Engineer, Plugin Developer PlatformApplied AI EngineeringSan Francisco](https://openai.com/careers/android-engineer-plugin-developer-platform-san-francisco/)
+- [Applied AI ArchitectTechnical SuccessSingapore](https://openai.com/careers/applied-ai-architect-singapore/)
+- [Applied AI ArchitectTechnical Success3 locations](https://openai.com/careers/applied-ai-architect-delhi-india/)
+- [Applied AI ArchitectTechnical SuccessNew York City](https://openai.com/careers/applied-ai-architect-new-york-city/)
+- [Applied AI ArchitectTechnical SuccessSydney, Australia](https://openai.com/careers/applied-ai-architect-sydney-australia/)
+- [Applied AI ArchitectTechnical SuccessUS - Remote](https://openai.com/careers/applied-ai-architect-us-remote/)
+- [Applied AI ArchitectTechnical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-architect-seoul-south-korea/)
+- [Applied AI Architect (Brazil)Technical SuccessSão Paulo](https://openai.com/careers/applied-ai-architect-(brazil)-sao-paulo/)
+- [Applied AI Architect, CyberTechnical Success](https://openai.com/careers/applied-ai-architect-cyber-vancouver/)
+- [Applied AI Architect, CyberTechnical Success5 locations](https://openai.com/careers/applied-ai-architect-cyber-dublin-ireland/)
+- [Applied AI Architect, CyberTechnical Success2 locations](https://openai.com/careers/applied-ai-architect-cyber-san-francisco/)
+- [Applied AI Architect, Cyber Healthcare Technical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-cyber-healthcare-san-francisco/)
+- [Applied AI Architect, Cyber | KoreaTechnical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-architect-cyber-or-korea-seoul-south-korea/)
+- [Applied AI Architect, Digital NativesTechnical SuccessDublin, Ireland](https://openai.com/careers/applied-ai-architect-digital-natives-dublin-ireland/)
+- [Applied AI Architect, Digital NativesTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-digital-natives-san-francisco/)
+- [Applied AI Architect, EducationTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-architect-education-london-uk/)
+- [Applied AI Architect, GovernmentOpenAI for GovWashington, DC](https://openai.com/careers/applied-ai-architect-government-washington-dc/)
+- [Applied AI Architect, Healthcare & Life SciencesTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-healthcare-and-life-sciences-san-francisco/)
+- [Applied AI Architect, Large EnterpriseTechnical SuccessAmsterdam, Netherlands](https://openai.com/careers/applied-ai-architect-large-enterprise-amsterdam-netherlands/)
+- [Applied AI Architect, Large EnterpriseTechnical SuccessParis, France](https://openai.com/careers/applied-ai-architect-large-enterprise-paris-france/)
+- [Applied AI Architect, Large EnterpriseTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-architect-large-enterprise-london-uk/)
+- [Applied AI Architect, Large EnterpriseTechnical SuccessMunich, Germany](https://openai.com/careers/applied-ai-architect-large-enterprise-munich-germany/)
+- [Applied AI Architect, Large EnterpriseTechnical SuccessStockholm, Sweden](https://openai.com/careers/applied-ai-architect-large-enterprise-stockholm-sweden/)
+- [Applied AI Architect, OpenAI for GovernmentOpenAI for GovLondon, UK](https://openai.com/careers/applied-ai-architect-openai-for-government-london-uk/)
+- [Applied AI Architect, PartnerTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-architect-partner-tokyo-japan/)
+- [Applied AI Architect - TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-architect-tokyo-tokyo-japan/)
+- [Applied AI Architect- West Technical SuccessSan Francisco](https://openai.com/careers/applied-ai-architect-west-san-francisco/)
+- [Applied AI Delivery LeadAI SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-delivery-lead-seoul-south-korea/)
+- [Applied AI Delivery LeadTechnical SuccessUS - Remote](https://openai.com/careers/applied-ai-delivery-lead-us-remote/)
+- [Applied AI Delivery LeadTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-delivery-lead-san-francisco/)
+- [Applied AI Delivery Lead - LondonTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-delivery-lead-london-london-uk/)
+- [Applied AI Delivery Lead - Mountain ViewTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-delivery-lead-mountain-view-san-francisco/)
+- [Applied AI Delivery Lead - NYCTechnical SuccessNew York City](https://openai.com/careers/applied-ai-delivery-lead-nyc-new-york-city/)
+- [Applied AI Delivery Lead (Spanish-Speaking) - NYCTechnical SuccessNew York City](https://openai.com/careers/applied-ai-delivery-lead-(spanish-speaking)-nyc-new-york-city/)
+- [Applied AI Delivery Lead (Spanish-Speaking) - San FranciscoTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-delivery-lead-(spanish-speaking)-san-francisco-san-francisco/)
+- [Applied AI Delivery Lead (Spanish-Speaking) - US RemoteTechnical SuccessUS - Remote](https://openai.com/careers/applied-ai-delivery-lead-(spanish-speaking)-us-remote-us-remote/)
+- [Applied AI Delivery Lead, TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-delivery-lead-tokyo-tokyo-japan/)
+- [Applied AI EngineerTechnical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-singapore/)
+- [Applied AI EngineerTechnical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-engineer-seoul-south-korea/)
+- [Applied AI EngineerTechnical SuccessSydney, Australia](https://openai.com/careers/applied-ai-engineer-sydney-australia/)
+- [Applied AI EngineerTechnical Success3 locations](https://openai.com/careers/applied-ai-engineer-delhi-india/)
+- [Applied AI Engineer, API Platform, Digital NativesTechnical SuccessNew York City](https://openai.com/careers/applied-ai-engineer-api-platform-digital-natives-new-york-city/)
+- [Applied AI Engineer, API Platform, Digital NativesTechnical Success2 locations](https://openai.com/careers/applied-ai-engineer-api-platform-digital-natives-san-francisco/)
+- [Applied AI Engineer, Codex Core AgentCodex - Engineering3 locations](https://openai.com/careers/applied-ai-engineer-codex-core-agent-san-francisco/)
+- [Applied AI Engineer, CyberTechnical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-cyber-singapore/)
+- [Applied AI Engineer, Cyber, GovernmentOpenAI for GovWashington, DC](https://openai.com/careers/applied-ai-engineer-cyber-government-washington-dc/)
+- [Applied AI Engineer, Cyber | TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-engineer-cyber-or-tokyo-tokyo-japan/)
+- [Applied AI Engineer, Digital NativesTechnical SuccessSão Paulo](https://openai.com/careers/applied-ai-engineer-digital-natives-sao-paulo/)
+- [Applied AI Engineer, Digital NativesTechnical SuccessMunich, Germany](https://openai.com/careers/applied-ai-engineer-digital-natives-munich-germany/)
+- [Applied AI Engineer, Digital NativesTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-engineer-digital-natives-london-uk/)
+- [Applied AI Engineer, Digital NativesTechnical SuccessParis, France](https://openai.com/careers/applied-ai-engineer-digital-natives-paris-france/)
+- [Applied AI Engineer, EnterpriseTechnical Success4 locations](https://openai.com/careers/applied-ai-engineer-enterprise-san-francisco/)
+- [Applied AI Engineer, Government OpenAI for GovWashington, DC](https://openai.com/careers/applied-ai-engineer-government-washington-dc/)
+- [Applied AI Engineer, Large EnterpriseTechnical SuccessMunich, Germany](https://openai.com/careers/applied-ai-engineer-large-enterprise-munich-germany/)
+- [Applied AI Engineer, Mid-Market EnterpriseTechnical Success3 locations](https://openai.com/careers/applied-ai-engineer-mid-market-enterprise-san-francisco/)
+- [Applied AI Engineer, Mid-Market EnterpriseTechnical Success3 locations](https://openai.com/careers/applied-ai-engineer-mid-market-enterprise-san-francisco-2/)
+- [Applied AI Engineer, PluginsTechnical SuccessLondon, UK](https://openai.com/careers/applied-ai-engineer-plugins-london-uk/)
+- [Applied AI Engineer, PluginsTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-engineer-plugins-san-francisco/)
+- [Applied AI Engineer, Sign in with ChatGPTTechnical SuccessSan Francisco](https://openai.com/careers/applied-ai-engineer-sign-in-with-chatgpt-san-francisco/)
+- [Applied AI Engineer, StartupsTechnical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-startups-singapore/)
+- [Applied AI Engineer, StartupsTechnical Success2 locations](https://openai.com/careers/applied-ai-engineer-startups-san-francisco/)
+- [Applied AI Engineer, Startups Technical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-engineer-startups-tokyo-japan/)
+- [Applied AI Engineer, Startups (Korean-speaking)Technical SuccessSeoul, South Korea](https://openai.com/careers/applied-ai-engineer-startups-(korean-speaking)-seoul-south-korea/)
+- [Applied AI Engineer, Startups (Mandarin-speaking)Technical SuccessSingapore](https://openai.com/careers/applied-ai-engineer-startups-(mandarin-speaking)-singapore/)
+- [Applied AI Engineer - TokyoTechnical SuccessTokyo, Japan](https://openai.com/careers/applied-ai-engineer-tokyo-tokyo-japan/)
+- [Applied Data Scientist, Personalization & Machine LearningData ScienceSan Francisco](https://openai.com/careers/applied-data-scientist-personalization-and-machine-learning-san-francisco/)
+- [ASIC Firmware Engineer, ModelingHardwareSan Francisco](https://openai.com/careers/asic-firmware-engineer-modeling-san-francisco/)
+- [Backend Engineer, Consumer DevicesSoftwareSan Francisco](https://openai.com/careers/backend-engineer-consumer-devices-san-francisco/)
+- [Backend Software Engineer, Applied FoundationsApplied AI Engineering2 locations](https://openai.com/careers/backend-software-engineer-applied-foundations-san-francisco/)
+- [Backend Software Engineer, GovApplied AI Engineering3 locations](https://openai.com/careers/backend-software-engineer-gov-washington-dc/)
+- [ChatGPT Performance EngineerApplied AI Engineering4 locations](https://openai.com/careers/chatgpt-performance-engineer-san-francisco/)
+- [Client Platform EngineerSecuritySan Francisco](https://openai.com/careers/client-platform-engineer-san-francisco/)
+- [Component and Product Quality Engineer, InterconnectsHardwareSan Francisco](https://openai.com/careers/component-and-product-quality-engineer-interconnects-san-francisco/)
+- [Compute Electrical Engineer, RoboticsRoboticsSan Francisco](https://openai.com/careers/compute-electrical-engineer-robotics-san-francisco/)
+- [Connectivity Software Engineer, Consumer DevicesSoftwareSan Francisco](https://openai.com/careers/connectivity-software-engineer-consumer-devices-san-francisco/)
 
 ## jobs.ashbyhq.com
 https://jobs.ashbyhq.com/ande
 
 - [Software Engineer, AIEngineering • New York City • Full time • On-site](https://jobs.ashbyhq.com/ande/7c3c8fab-ec3a-4dad-9ae1-bd1b7f767be5)
 - [Software Engineer, AI (Early Career)Engineering • New York City • Full time • On-site](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1)
+
+## job-boards.greenhouse.io
+https://job-boards.greenhouse.io/graphonai
+
+- no job-looking links found (open pages/ file to check)
 
 ## jobs.lever.co
 https://jobs.lever.co/palantir
@@ -729,10 +729,13 @@ https://jobs.lever.co/palantir
 https://www.workatastartup.com/jobs
 
 - [Engineering](https://www.workatastartup.com/jobs/v2?role=eng)
-- [MasonMason is the fastest way to take smart devices from idea to end userFull Stack Software EngineerFull-time · Seattle, WA](https://www.workatastartup.com/jobs/30657)
 - [MasonMason is the fastest way to take smart devices from idea to end userSoftware Engineer - BackendFull-time · Seattle, WA · $80K - $140K](https://www.workatastartup.com/jobs/13302)
+- [MasonMason is the fastest way to take smart devices from idea to end userFull Stack Software EngineerFull-time · Seattle, WA](https://www.workatastartup.com/jobs/30657)
+- [Before HealthBuilding the last wearable you'll ever need.Founding Software EngineerFull-time · San Francisco, CA, US · $150K - $200K](https://www.workatastartup.com/jobs/129902)
+- [Before HealthBuilding the last wearable you'll ever need.Founding Hardware Engineer Full-time · San Francisco, CA, US · $150K - $220K](https://www.workatastartup.com/jobs/134192)
 - [Mantle MachinesThe pit crew for machines and robots.Founding Product EngineerFull-time · San Francisco, CA, US · $170K - $210K](https://www.workatastartup.com/jobs/126866)
 - [VolarenPersonal agent for retail investorsSoftware EngineerFull-time · San Francisco, CA, US / Remote (US) · $50K - $150K](https://www.workatastartup.com/jobs/111785)
+- [RationalFirst Zero-human Accounting FirmForward-Deployed EngineerFull-time · San Francisco, CA, US · $120K - $200K](https://www.workatastartup.com/jobs/106940)
 - [PangoAgentic OS for e-commerce operationsFounding Engineer (Full-stack)Full-time · Stockholm, Stockholm County, SE / New York, NY, US](https://www.workatastartup.com/jobs/112412)
 - [ArdenAI operating system for factoriesFounding EngineerFull-time · San Francisco, CA, US · $160K - $200K](https://www.workatastartup.com/jobs/126051)
 - [AgentPhonePhone Numbers for AI AgentsFounding EngineerFull-time · New York, NY, US / San Francisco, CA, US · $140K - $250K](https://www.workatastartup.com/jobs/98603)
@@ -744,68 +747,64 @@ https://www.workatastartup.com/jobs
 - [Software Engineer Jobs in Los Angeles](https://www.workatastartup.com/jobs/los-angeles/software-engineer)
 - [Remote Software Engineer Jobs](https://www.workatastartup.com/jobs/r/software-engineer)
 
-## jobs.a16z.com
-https://jobs.a16z.com/jobs
-
-- [Infrastructure Solution Architect, Montreal](https://jobs.a16z.com/jobs/mistral-ai/b70211bb-1941-4e9b-87fc-004bf045cf4b--infrastructure-solution-architect-montreal)
-- [Infrastructure Solution Architect, Amsterdam](https://jobs.a16z.com/jobs/mistral-ai/905b0c5d-9016-445e-8786-5fa0e28d03cd--infrastructure-solution-architect-amsterdam)
-- [Infrastructure Solution Architect, Singapore](https://jobs.a16z.com/jobs/mistral-ai/5ce95c64-845f-4d9c-ae8e-488c94654663--infrastructure-solution-architect-singapore)
-- [Solution Engineer](https://jobs.a16z.com/jobs/tanium/8488258--solution-engineer)
-- [Shield AI](https://jobs.a16z.com/jobs/shield-ai)
-- [Software Engineer, Applied AI](https://jobs.a16z.com/jobs/kaizen-labs/fea8a38f-0f22-47d6-bbf9-a72ef6bb215c--software-engineer-applied-ai)
-- [Backend Engineer, Trust and Safety](https://jobs.a16z.com/jobs/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a--backend-engineer-trust-and-safety)
-- [Backend Engineer, Trust and Safety](https://jobs.a16z.com/jobs/resend/7da26fc5-1958-43f2-97dd-7df9a8256119--backend-engineer-trust-and-safety)
-
 ## www.ycombinator.com
 https://www.ycombinator.com/jobs/role/software-engineer
 
-- [Founding Growth Engineer](https://www.ycombinator.com/companies/harnessrouter/jobs/fUpvLfa-founding-growth-engineer)
-- [Software Engineer](https://www.ycombinator.com/companies/codes-health/jobs/lQbHLbP-software-engineer)
-- [Singapore Full Stack Engineer](https://www.ycombinator.com/companies/entangl/jobs/FEnqNdJ-singapore-full-stack-engineer)
-- [Developer Experience Engineer [In Person, SF]](https://www.ycombinator.com/companies/recall-ai/jobs/wWqvjDn-developer-experience-engineer-in-person-sf)
-- [Software Engineer](https://www.ycombinator.com/companies/candid-health/jobs/WIMeHdk-software-engineer)
-- [Design Engineer](https://www.ycombinator.com/companies/truewind/jobs/klMzG4R-design-engineer)
-- [Product Engineer, Bookface](https://www.ycombinator.com/companies/y-combinator/jobs/sVRZiOZ-product-engineer-bookface)
-- [Fullstack Software Engineer](https://www.ycombinator.com/companies/intryc/jobs/Lr6k3V0-fullstack-software-engineer)
-- [Software engineer, Forward Deployed](https://www.ycombinator.com/companies/aviator/jobs/DTTCGHC-software-engineer-forward-deployed)
-- [🚀 AI Engineer, Platform](https://www.ycombinator.com/companies/readily/jobs/Wx4vvAv-ai-engineer-platform)
-- [Full Stack Software Engineer](https://www.ycombinator.com/companies/retailready/jobs/wEGXWv4-full-stack-software-engineer)
-- [Software Engineer (Operations Team)](https://www.ycombinator.com/companies/corgi/jobs/8YOG04g-software-engineer-operations-team)
-- [Forward Deployed Engineer](https://www.ycombinator.com/companies/apten/jobs/WG3h6Jr-forward-deployed-engineer)
 - [Software Engineer (Full Stack)](https://www.ycombinator.com/companies/kobalt-labs/jobs/NpKtQhi-software-engineer-full-stack)
-- [Forward Deployed Engineer](https://www.ycombinator.com/companies/confido/jobs/XgiWhOL-forward-deployed-engineer)
-- [Applied AI Engineer](https://www.ycombinator.com/companies/infer/jobs/1DhbYdF-applied-ai-engineer)
-- [Product Engineer](https://www.ycombinator.com/companies/assembly-hoa/jobs/9R7bAZy-product-engineer)
-- [SDE3 Backend](https://www.ycombinator.com/companies/material-depot/jobs/8IHa3WI-sde3-backend)
-- [Software Engineer](https://www.ycombinator.com/companies/middesk/jobs/gjYyOLh-software-engineer)
-- [Software Engineer - Manufacturing Execution Systems](https://www.ycombinator.com/companies/rmfg/jobs/mJPrle8-software-engineer-manufacturing-execution-systems)
-- [Forward Deployed Robotics Engineer](https://www.ycombinator.com/companies/azalea-robotics-corporation/jobs/eIjr1km-forward-deployed-robotics-engineer)
-- [Product Engineer (ES)](https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es)
-- [Software Engineer](https://www.ycombinator.com/companies/novelcare/jobs/jaYqk7J-software-engineer)
-- [Growth Engineer](https://www.ycombinator.com/companies/rove/jobs/bJWUbv2-growth-engineer)
 - [Forward Deployed Engineer](https://www.ycombinator.com/companies/prosights/jobs/GQaqiBZ-forward-deployed-engineer)
+- [Developer Experience Engineer [In Person, SF]](https://www.ycombinator.com/companies/recall-ai/jobs/wWqvjDn-developer-experience-engineer-in-person-sf)
+- [Software engineer, Forward Deployed](https://www.ycombinator.com/companies/aviator/jobs/DTTCGHC-software-engineer-forward-deployed)
+- [Founding Engineer, AI Agents](https://www.ycombinator.com/companies/shasta-health/jobs/7ayoHiu-founding-engineer-ai-agents)
+- [Founding Growth Engineer](https://www.ycombinator.com/companies/harnessrouter/jobs/fUpvLfa-founding-growth-engineer)
+- [Software Engineer - Manufacturing Execution Systems](https://www.ycombinator.com/companies/rmfg/jobs/mJPrle8-software-engineer-manufacturing-execution-systems)
+- [Growth Engineer](https://www.ycombinator.com/companies/rove/jobs/bJWUbv2-growth-engineer)
+- [Forward Deployed Engineer](https://www.ycombinator.com/companies/apten/jobs/WG3h6Jr-forward-deployed-engineer)
+- [Software Engineer](https://www.ycombinator.com/companies/middesk/jobs/gjYyOLh-software-engineer)
+- [Software Engineer](https://www.ycombinator.com/companies/novelcare/jobs/jaYqk7J-software-engineer)
+- [Software Engineer](https://www.ycombinator.com/companies/confido/jobs/fm8NtZT-software-engineer)
+- [🚀 AI Engineer, Platform](https://www.ycombinator.com/companies/readily/jobs/Wx4vvAv-ai-engineer-platform)
+- [Full Stack Engineer](https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer)
+- [Product Engineer, Bookface](https://www.ycombinator.com/companies/y-combinator/jobs/sVRZiOZ-product-engineer-bookface)
+- [Software Engineer, Entity Resolution](https://www.ycombinator.com/companies/crustdata/jobs/mI4YUK9-software-engineer-entity-resolution)
+- [Avionics Engineer](https://www.ycombinator.com/companies/artifact-2/jobs/2FKYUO3-avionics-engineer)
+- [Design Engineer](https://www.ycombinator.com/companies/truewind/jobs/klMzG4R-design-engineer)
+- [Applied AI Engineer](https://www.ycombinator.com/companies/infer/jobs/1DhbYdF-applied-ai-engineer)
+- [Forward Deployed Robotics Engineer](https://www.ycombinator.com/companies/azalea-robotics-corporation/jobs/eIjr1km-forward-deployed-robotics-engineer)
+- [SDE3 Backend](https://www.ycombinator.com/companies/material-depot/jobs/8IHa3WI-sde3-backend)
+- [Software Engineer](https://www.ycombinator.com/companies/candid-health/jobs/WIMeHdk-software-engineer)
+- [Software Engineer](https://www.ycombinator.com/companies/codes-health/jobs/lQbHLbP-software-engineer)
+- [Full Stack Software Engineer](https://www.ycombinator.com/companies/retailready/jobs/wEGXWv4-full-stack-software-engineer)
+- [Product Engineer](https://www.ycombinator.com/companies/assembly-hoa/jobs/9R7bAZy-product-engineer)
+- [Founding Engineer - AI Infra](https://www.ycombinator.com/companies/mspilot/jobs/CuNpIm2-founding-engineer-ai-infra)
+- [Product Engineer (ES)](https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es)
 - [Software Engineer Jobs](https://www.ycombinator.com/jobs/role/software-engineer)
 - [Software Engineer Jobs in San Francisco](https://www.ycombinator.com/jobs/role/software-engineer/san-francisco)
 - [Software Engineer Jobs in New York](https://www.ycombinator.com/jobs/role/software-engineer/new-york)
 - [Software Engineer Jobs in Los Angeles](https://www.ycombinator.com/jobs/role/software-engineer/los-angeles)
 - [Remote Software Engineer Jobs](https://www.ycombinator.com/jobs/role/software-engineer/remote)
 
+## jobs.a16z.com
+https://jobs.a16z.com/jobs
+
+- no job-looking links found (open pages/ file to check)
+
 ## jobs.sequoiacap.com
 https://jobs.sequoiacap.com/jobs
 
-- [Process Safety Engineer, Satellites](https://boards.greenhouse.io/spacex/jobs/9003100002?gh_jid=9003100002)
-- [Hardware Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/9004098002?gh_jid=9004098002)
+- [Data Engineer, Ground Network Engineering (Gateway)](https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002)
+- [Integration & Test Engineer (Composites Test)](https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002)
+- [Application Engineering Lead](https://www.wiz.io/careers/job/4739058006/:title?gh_jid=4739058006)
 - [GTM AI Engineer](https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002)
 - [Analytics Engineer](https://job-boards.greenhouse.io/verkada/jobs/5331670007)
 - [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007)
+- [Robotics Electrical Engineer](https://jobs.ashbyhq.com/mecka.ai/cbf56e84-68fa-490a-8eed-ced68dc2d0db)
+- [Tactile Sensing Engineer](https://jobs.ashbyhq.com/mecka.ai/a0c4dc08-72bc-4b08-a170-ee0ca8c62551)
 
 ## jobs.khoslaventures.com
 https://jobs.khoslaventures.com/jobs
 
+- [Forward Deployed Data Collection Specialist](https://jobs.khoslaventures.com/companies/rhoda-ai-2/jobs/104476055-forward-deployed-data-collection-specialist)
 - [Rhoda AI](https://jobs.khoslaventures.com/companies/rhoda-ai-2)
-- [Scientific Data Engineer](https://jobs.khoslaventures.com/companies/newlimit/jobs/104386711-scientific-data-engineer)
-- [Spacecraft Systems Engineer, Flight Safety for Re-Entry Vehicles](https://jobs.khoslaventures.com/companies/varda-space-industries-2/jobs/104385820-spacecraft-systems-engineer-flight-safety-for-re-entry-vehicles)
-- [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](https://jobs.khoslaventures.com/companies/varda-space-industries-2/jobs/104385818-spacecraft-mission-operations-and-autonomy-engineer-re-entry-vehicles)
 
 ## jobs.signalfire.com
 https://jobs.signalfire.com/jobs
@@ -818,46 +817,46 @@ https://jobs.signalfire.com/jobs
 https://wellfound.com/role/software-engineer
 
 - [Software Engineer](https://wellfound.com/jobs/3272257-software-engineer)
+- [Software Engineer](https://wellfound.com/jobs/5378912-software-engineer)
 - [Software Engineer](https://wellfound.com/jobs/5330430-software-engineer)
 - [Software Engineer II](https://wellfound.com/jobs/4924710-software-engineer-ii)
-- [Software Engineer](https://wellfound.com/jobs/5378912-software-engineer)
 - [Software Engineer](https://wellfound.com/jobs/5387848-software-engineer)
-- [Software Engineers](https://wellfound.com/jobs/5463552-software-engineers)
-- [Software Engineer](https://wellfound.com/jobs/4981464-software-engineer)
+- [Software Engineer](https://wellfound.com/jobs/5463552-software-engineer)
 - [Junior QA Engineer](https://wellfound.com/jobs/4875063-junior-qa-engineer)
+- [Software Engineer](https://wellfound.com/jobs/2421931-software-engineer)
 - [Software Engineer - Infrastructure](https://wellfound.com/jobs/5374877-software-engineer-infrastructure)
 - [Software Engineer](https://wellfound.com/jobs/3627530-software-engineer)
 - [Software Engineer, iOS](https://wellfound.com/jobs/5316158-software-engineer-ios)
 - [Software Engineer, Backend](https://wellfound.com/jobs/5316157-software-engineer-backend)
 - [Software Engineer, Agents](https://wellfound.com/jobs/5316155-software-engineer-agents)
+- [Software Engineer](https://wellfound.com/jobs/5160345-software-engineer)
+- [Forward Deployed Engineer](https://wellfound.com/jobs/5160337-forward-deployed-engineer)
+- [Software Engineer](https://wellfound.com/jobs/5183060-software-engineer)
+- [Software Engineer](https://wellfound.com/jobs/5296530-software-engineer)
+- [Software Engineer](https://wellfound.com/jobs/5374530-software-engineer)
+- [Software Engineer](https://wellfound.com/jobs/4627146-software-engineer)
 - [Software Engineer, Frontend](https://wellfound.com/jobs/4821850-software-engineer-frontend)
 - [Software Engineer, AI Agent & LLM](https://wellfound.com/jobs/4504150-software-engineer-ai-agent-llm)
-- [Application Software Engineer](https://wellfound.com/jobs/5451520-application-software-engineer)
-- [Software Engineer, Simulation](https://wellfound.com/jobs/5222040-software-engineer-simulation)
-- [Software Engineer (Components)](https://wellfound.com/jobs/4767170-software-engineer-components)
-- [Software Engineer](https://wellfound.com/jobs/5183060-software-engineer)
-- [Software Engineer](https://wellfound.com/jobs/4599078-software-engineer)
-- [Design Engineer](https://wellfound.com/jobs/4897791-design-engineer)
-- [Software Engineer](https://wellfound.com/jobs/5296530-software-engineer)
+- [Software Engineer, Cisco](https://wellfound.com/jobs/5419330-software-engineer-cisco)
+- [Software Engineer](https://wellfound.com/jobs/5395550-software-engineer)
 - [Software Engineer, Infrastructure](https://wellfound.com/jobs/3413523-software-engineer-infrastructure)
 - [Software Engineer, Platform](https://wellfound.com/jobs/4812003-software-engineer-platform)
 - [Software Engineer, Growth](https://wellfound.com/jobs/4797244-software-engineer-growth)
-- [Software Engineer II](https://wellfound.com/jobs/5290780-software-engineer-ii)
-- [Software Engineer I](https://wellfound.com/jobs/4579450-software-engineer-i)
-- [Software Engineer](https://wellfound.com/jobs/2421931-software-engineer)
-- [Software Engineer](https://wellfound.com/jobs/5160345-software-engineer)
-- [Forward Deployed Engineer](https://wellfound.com/jobs/5160337-forward-deployed-engineer)
-- [Software Engineer – Identity & Access Management](https://wellfound.com/jobs/5379000-software-engineer-identity-access-management)
-- [Software Engineer](https://wellfound.com/jobs/5299650-software-engineer)
 - [Software Engineer](https://wellfound.com/jobs/5375039-software-engineer)
 - [Machine Learning Engineer](https://wellfound.com/jobs/5079539-product-manager-clone)
 - [Junior Software Engineer](https://wellfound.com/jobs/4971440-junior-software-engineer)
-- [Software Engineer](https://wellfound.com/jobs/5374530-software-engineer)
-- [Founding Engineering Lead](https://wellfound.com/jobs/5434396-founding-engineering-lead-clone)
-- [.NET Developer Remote](https://wellfound.com/role/r/.net-developer)
-- [Full Stack Engineer Remote](https://wellfound.com/role/r/full-stack-engineer)
-- [.NET Developer](https://wellfound.com/role/.net-developer)
-- [Full Stack Engineer](https://wellfound.com/role/full-stack-engineer)
+- [Application Software Engineer](https://wellfound.com/jobs/5451520-application-software-engineer)
+- [Software Engineer, Simulation](https://wellfound.com/jobs/5222040-software-engineer-simulation)
+- [Software Engineer (Components)](https://wellfound.com/jobs/4767170-software-engineer-components)
+- [Software Engineer - Backend](https://wellfound.com/jobs/1583809-software-engineer-backend)
+- [Software Engineer - Embedded Systems](https://wellfound.com/jobs/927086-software-engineer-embedded-systems)
+- [Software Engineer - Frontend](https://wellfound.com/jobs/3283307-software-engineer-frontend)
+- [UI Developer Remote](https://wellfound.com/role/r/ui-developer)
+- [Mainframe Developer Remote](https://wellfound.com/role/r/mainframe-developer)
+- [D3 JS Developer Remote](https://wellfound.com/role/r/d3-js-developer)
+- [UI Developer](https://wellfound.com/role/ui-developer)
+- [Mainframe Developer](https://wellfound.com/role/mainframe-developer)
+- [D3 JS Developer](https://wellfound.com/role/d3-js-developer)
 - [Junior Software Engineer Jobs](https://wellfound.com/job-collections/junior-software-engineer-jobs)
 - [Remote Software Engineer Jobs](https://wellfound.com/role/r/software-engineer)
 - [Frontend Developer Jobs in San Francisco](https://wellfound.com/role/l/frontend-engineer/san-francisco)
@@ -918,6 +917,12 @@ https://builtin.com/jobs/dev-engineering
 - [Test Engineer Jobs](https://builtin.com/jobs/dev-engineering/search/test-engineer)
 - [Web Developer Jobs](https://builtin.com/jobs/dev-engineering/search/web-developer)
 
+## hiring.cafe
+https://hiring.cafe/
+
+- [🚀 We’re hiring a Founding Product Engineer](https://hiringcafe.com/work-here/founding-engineer-product-fullstack)
+- [Software Engineer jobs](https://hiringcafe.com/jobs/software-engineer)
+
 ## jobright.ai
 https://jobright.ai/jobs/search?value=software%20engineer%20new%20grad
 
@@ -961,140 +966,6 @@ https://github.com/SimplifyJobs/New-Grad-Positions
 - [Latitude AI](https://simplify.jobs/c/LatitudeAI)
 - [Princeton University](https://simplify.jobs/c/Princeton-University)
 
-## www.ai-jobs.net
-https://www.ai-jobs.net/
-
-- [Control Systems Engineer (Instrumentation & Controls)](https://foorilla.com/hiring/jobs/control-systems-engineer-instrumentation-controls-united-states-california-folsom-4421283/)
-- [Application Developer-Java & Web Technologies](https://foorilla.com/hiring/jobs/application-developer-java-web-technologies-austin-us-4421395/)
-- [Application Developer-Open Source](https://foorilla.com/hiring/jobs/application-developer-open-source-san-francisco-us-4421396/)
-- [Application Developer-Hybrid Cloud Manage](https://foorilla.com/hiring/jobs/application-developer-hybrid-cloud-manage-tempe-us-4421397/)
-- [Data Engineer-Business Intelligence](https://foorilla.com/hiring/jobs/data-engineer-business-intelligence-austin-us-4421460/)
-- [Application Developer-PeopleSoft](https://foorilla.com/hiring/jobs/application-developer-peoplesoft-dallas-us-4421398/)
-- [Software Requirement Engineer (m/w/d) Embedded Systeme](https://foorilla.com/hiring/jobs/software-requirement-engineer-mwd-embedded-systeme-niederndorf-4420968/)
-- [Software Engineer (m/w/d) Embedded Linux](https://foorilla.com/hiring/jobs/software-engineer-mwd-embedded-linux-niederndorf-4420971/)
-- [Software Engineer (m/w/d) Embedded Connectivity](https://foorilla.com/hiring/jobs/software-engineer-mwd-embedded-connectivity-niederndorf-4420970/)
-- [Software Engineer (m/w/d) Embedded UI](https://foorilla.com/hiring/jobs/software-engineer-mwd-embedded-ui-niederndorf-4420969/)
-- [Founding Design Engineer](https://foorilla.com/hiring/jobs/founding-design-engineer-new-york-united-states-4421254/)
-- [The Developer Job Flipped in One Year](https://foorilla.com/media/items/the-developer-job-flipped-in-one-year-752171/)
-- [It Seems Like Everyone’s Aunt Got Them Mangled AI Slop Gifts for Christmas](https://foorilla.com/media/items/it-seems-like-everyones-aunt-got-them-mangled-ai-slop-gifts-for-christmas-752107/)
-- [Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human](https://foorilla.com/media/items/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human-752185/)
-- [New York’s AI safety law starts on 1 January, with fines of up to $3M](https://foorilla.com/media/items/new-yorks-ai-safety-law-starts-on-1-january-with-fines-of-up-to-3m-752190/)
-- [WARNING: Suleyman's Terrifying 2027 AI Vision Is Overhyped](https://foorilla.com/media/items/warning-suleymans-terrifying-2027-ai-vision-is-overhyped-752067/)
-- [7 of 8 AI agents picked 37](https://foorilla.com/media/items/7-of-8-ai-agents-picked-37-752128/)
-- [Why AI agents need real-time data](https://foorilla.com/media/items/why-ai-agents-need-real-time-data-752192/)
-- [v2.4.0 Dual-topology OODA (Back to the origins) [Release] @ vulnerator-ai](https://foorilla.com/code/updates/irrazvulnerator-ai-v240-dual-topology-ooda-back-to-the-origins-116543/)
-- [v0.4.11 [Release] @ Pentest-Swarm-AI](https://foorilla.com/code/updates/armur-aipentest-swarm-ai-v0411-116460/)
-- [v0.1 [Release] @ Pentest-Swarm-AI](https://foorilla.com/code/updates/armur-aipentest-swarm-ai-v01-116461/)
-- [AI Breakfast Lab](https://foorilla.com/meet/events/ai-breakfast-lab-9-56188/)
-- [MomentumTech AI](https://foorilla.com/meet/organizers/momentumtech-ai-10202/)
-- [AI UNLEASHED SUMMIT!](https://foorilla.com/meet/events/ai-unleashed-summit-8-56655/)
-- [AI Unleashed Summit!](https://foorilla.com/meet/events/ai-unleashed-summit-9-57291/)
-- [AI Unleashed Summit!](https://foorilla.com/meet/events/ai-unleashed-summit-10-57924/)
-- [The future of AI, Entrepreneurship and Venture Capital](https://foorilla.com/meet/organizers/the-future-of-ai-entrepreneurship-and-venture-capital-7792/)
-- [AI Unleashed Summit!](https://foorilla.com/meet/events/ai-unleashed-summit-12-58470/)
-- [Austin / TX / Tech, Entrepreneurship, AI & Venture Capital](https://foorilla.com/meet/organizers/austin-tx-tech-entrepreneurship-ai-venture-capital-10631/)
-- [AI Unleashed Summit!](https://foorilla.com/meet/events/ai-unleashed-summit-14-59180/)
-- [N Tech, Entrepreneurship, AI, Careers and Venture Capital!](https://foorilla.com/meet/organizers/n-tech-entrepreneurship-ai-careers-and-venture-capital-18017/)
-- [AWS SBG at Riphah International University - Raiwind Campus](https://foorilla.com/meet/organizers/aws-sbg-at-riphah-international-university-raiwind-campus-10528/)
-- [The Meeting’s Over. Now What? Turn Messy Notes into Next Steps with AI](https://foorilla.com/meet/events/the-meetings-over-now-what-turn-messy-notes-into-next-steps-with-ai-62155/)
-- [Akron AI Explorers](https://foorilla.com/meet/organizers/akron-ai-explorers-18797/)
-- [AWS SBG at SRM Madurai College of Engineering & Technology](https://foorilla.com/meet/organizers/aws-sbg-at-srm-madurai-college-of-engineering-technology-18798/)
-- [AI Anonymous](https://foorilla.com/meet/events/ai-anonymous-16-52726/)
-- [Tsinghua University 10,345 [Org]](https://foorilla.com/entities/21218/)
-- [Shanghai Jiao Tong University 7,478 [Org]](https://foorilla.com/entities/21401/)
-- [Peking University 7,090 [Org]](https://foorilla.com/entities/21277/)
-- [Zhejiang University 6,903 [Org]](https://foorilla.com/entities/21339/)
-
-## github.com
-https://github.com/vanshb03/New-Grad-2027
-
-- [Developer articles](https://github.com/resources/articles)
-- [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
-- [2027-graduates](https://github.com/topics/2027-graduates)
-- [university](https://github.com/topics/university)
-- [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
-
-## hiring.cafe
-https://hiring.cafe/
-
-- [🚀 We’re hiring a Founding Product Engineer](https://hiringcafe.com/work-here/founding-engineer-product-fullstack)
-- [Software Engineer jobs](https://hiringcafe.com/jobs/software-engineer)
-
-## www.naukri.com
-https://www.naukri.com/software-engineer-jobs-in-bangalore
-
-- [Software Engineer](https://www.naukri.com/job-listings-software-engineer-apple-india-pvt-ltd-bengaluru-3-to-5-years-311226503581)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-311226914808)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-311226914854)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-311226914794)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-311226914838)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-18-to-23-years-311226914862)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-311226914974)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-311226914853)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914813)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914843)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914800)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-6-to-11-years-311226914859)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914868)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914914)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914793)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-10-years-311226915022)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226915023)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914818)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914900)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914860)
-- [Software Development Engineer Jobs In Delhi NCR](https://www.naukri.com/software-development-engineer-jobs-in-delhi-ncr)
-- [Software Engineer 2 Jobs In Delhi NCR](https://www.naukri.com/software-engineer-2-jobs-in-delhi-ncr)
-- [Software Test Engineer Jobs In Delhi NCR](https://www.naukri.com/software-test-engineer-jobs-in-delhi-ncr)
-- [Software Developer Jobs In Delhi NCR](https://www.naukri.com/software-developer-jobs-in-delhi-ncr)
-- [Software Engineering Developer Jobs In Delhi NCR](https://www.naukri.com/software-engineering-developer-jobs-in-delhi-ncr)
-- [Python Software Developer Jobs In Delhi NCR](https://www.naukri.com/python-software-developer-jobs-in-delhi-ncr)
-- [System Engineer Jobs In Delhi NCR](https://www.naukri.com/system-engineer-jobs-in-delhi-ncr)
-- [IT Software Engineer Jobs In Delhi NCR](https://www.naukri.com/it-software-engineer-jobs-in-delhi-ncr)
-- [Software Engineer 1 Jobs In Delhi NCR](https://www.naukri.com/software-engineer-1-jobs-in-delhi-ncr)
-- [Software Engineer 3 Jobs In Delhi NCR](https://www.naukri.com/software-engineer-3-jobs-in-delhi-ncr)
-- [Software Development Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-development-engineer-jobs-in-hyderabad-secunderabad)
-- [Software Engineer 2 Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineer-2-jobs-in-hyderabad-secunderabad)
-- [Software Test Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-test-engineer-jobs-in-hyderabad-secunderabad)
-- [Software Developer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-developer-jobs-in-hyderabad-secunderabad)
-- [Software Engineering Developer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineering-developer-jobs-in-hyderabad-secunderabad)
-- [Python Software Developer Jobs In Hyderabad Secunderabad](https://www.naukri.com/python-software-developer-jobs-in-hyderabad-secunderabad)
-- [System Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/system-engineer-jobs-in-hyderabad-secunderabad)
-- [IT Software Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/it-software-engineer-jobs-in-hyderabad-secunderabad)
-- [Software Engineer 1 Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineer-1-jobs-in-hyderabad-secunderabad)
-- [Software Engineer 3 Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineer-3-jobs-in-hyderabad-secunderabad)
-- [Software Development Engineer Jobs In Mumbai](https://www.naukri.com/software-development-engineer-jobs-in-mumbai)
-- [Software Engineer 2 Jobs In Mumbai](https://www.naukri.com/software-engineer-2-jobs-in-mumbai)
-- [Software Test Engineer Jobs In Mumbai](https://www.naukri.com/software-test-engineer-jobs-in-mumbai)
-- [Software Developer Jobs In Mumbai](https://www.naukri.com/software-developer-jobs-in-mumbai)
-- [Software Engineering Developer Jobs In Mumbai](https://www.naukri.com/software-engineering-developer-jobs-in-mumbai)
-- [Python Software Developer Jobs In Mumbai](https://www.naukri.com/python-software-developer-jobs-in-mumbai)
-- [System Engineer Jobs In Mumbai](https://www.naukri.com/system-engineer-jobs-in-mumbai)
-- [IT Software Engineer Jobs In Mumbai](https://www.naukri.com/it-software-engineer-jobs-in-mumbai)
-- [Software Engineer 1 Jobs In Mumbai](https://www.naukri.com/software-engineer-1-jobs-in-mumbai)
-- [Software Engineer 3 Jobs In Mumbai](https://www.naukri.com/software-engineer-3-jobs-in-mumbai)
-- [Software Development Engineer Jobs In Chennai](https://www.naukri.com/software-development-engineer-jobs-in-chennai)
-- [Software Engineer 2 Jobs In Chennai](https://www.naukri.com/software-engineer-2-jobs-in-chennai)
-- [Software Test Engineer Jobs In Chennai](https://www.naukri.com/software-test-engineer-jobs-in-chennai)
-- [Software Developer Jobs In Chennai](https://www.naukri.com/software-developer-jobs-in-chennai)
-- [Software Engineering Developer Jobs In Chennai](https://www.naukri.com/software-engineering-developer-jobs-in-chennai)
-- [Python Software Developer Jobs In Chennai](https://www.naukri.com/python-software-developer-jobs-in-chennai)
-- [System Engineer Jobs In Chennai](https://www.naukri.com/system-engineer-jobs-in-chennai)
-- [IT Software Engineer Jobs In Chennai](https://www.naukri.com/it-software-engineer-jobs-in-chennai)
-- [Software Engineer 1 Jobs In Chennai](https://www.naukri.com/software-engineer-1-jobs-in-chennai)
-- [Software Engineer 3 Jobs In Chennai](https://www.naukri.com/software-engineer-3-jobs-in-chennai)
-- [Software Development Engineer Jobs](https://www.naukri.com/software-development-engineer-jobs)
-- [Software Engineer 2 Jobs](https://www.naukri.com/software-engineer-2-jobs)
-- [Software Test Engineer Jobs](https://www.naukri.com/software-test-engineer-jobs)
-- [Software Developer Jobs](https://www.naukri.com/software-developer-jobs)
-- [Software Engineering Developer Jobs](https://www.naukri.com/software-engineering-developer-jobs)
-- [Python Software Developer Jobs](https://www.naukri.com/python-software-developer-jobs)
-- [System Engineer Jobs](https://www.naukri.com/system-engineer-jobs)
-- [IT Software Engineer Jobs](https://www.naukri.com/it-software-engineer-jobs)
-- [Software Engineer 1 Jobs](https://www.naukri.com/software-engineer-1-jobs)
-- [Software Engineer 3 Jobs](https://www.naukri.com/software-engineer-3-jobs)
-- [software engineer Jobs](https://www.naukri.com/software-engineer-jobs)
-
 ## news.ycombinator.com
 https://news.ycombinator.com/jobs
 
@@ -1116,6 +987,55 @@ https://news.ycombinator.com/jobs
 - [Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers](https://tasklet.ai/careers)
 - [Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth](https://atg.science/careers)
 - [UpCodes (YC S17) is hiring SDR's to sell AI compliance software](https://up.codes/careers)
+
+## www.ai-jobs.net
+https://www.ai-jobs.net/
+
+- [2027 Software Engineer I (Electronic Systems) - Hunt Valley, MD](https://foorilla.com/hiring/jobs/2027-software-engineer-i-electronic-systems-hunt-valley-md-us-maryland-hunt-valley-4424289/)
+- [Infrastructure Engineer](https://foorilla.com/hiring/jobs/infrastructure-engineer-london-england-gb-4423951/)
+- [System Automation Engineer - Observability (m/w/d)](https://foorilla.com/hiring/jobs/system-automation-engineer-observability-mwd-vienna-4424019/)
+- [Network Security Engineer (m/w/d)](https://foorilla.com/hiring/jobs/network-security-engineer-mwd-vienna-4424245/)
+- [PHP Developer Magento/Adobe Commerce (w/m/d))](https://foorilla.com/hiring/jobs/php-developer-magentoadobe-commerce-wmd-osterreich-4424247/)
+- [GA DOR TOSCA Platform Test Automation - Atlanta Local (818945)](https://foorilla.com/hiring/jobs/ga-dor-tosca-platform-test-automation-atlanta-local-818945-atlanta-united-states-4424021/)
+- [Software Developer](https://foorilla.com/hiring/jobs/software-developer-united-states-virginia-virginia-beach-4424287/)
+- [Security Engineering Service Line Leader](https://foorilla.com/hiring/jobs/security-engineering-service-line-leader-va-herndon-4424283/)
+- [Experienced – ServiceNow Developer - NextHub Bari](https://foorilla.com/hiring/jobs/experienced-servicenow-developer-nexthub-bari-bari-4423973/)
+- [Experienced – ServiceNow Developer](https://foorilla.com/hiring/jobs/experienced-servicenow-developer-milano-roma-4423974/)
+- [Application Developer-Cloud FullStack](https://foorilla.com/hiring/jobs/application-developer-cloud-fullstack-paramus-us-4423999/)
+- [Application Developer-EAI](https://foorilla.com/hiring/jobs/application-developer-eai-no-city-us-4424000/)
+- [Application Developer-zOS](https://foorilla.com/hiring/jobs/application-developer-zos-brookhaven-us-4424001/)
+- [Application Developer-zOS](https://foorilla.com/hiring/jobs/application-developer-zos-no-city-us-4424002/)
+- [Application Developer-Open Source](https://foorilla.com/hiring/jobs/application-developer-open-source-san-francisco-us-4424003/)
+- [Application Developer-zOS](https://foorilla.com/hiring/jobs/application-developer-zos-san-francisco-us-4424004/)
+- [Deep AI Rollouts Expose Readiness Gaps Locked in Before 2022](https://foorilla.com/media/items/deep-ai-rollouts-expose-readiness-gaps-locked-in-before-2022-753031/)
+- [Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims](https://foorilla.com/media/items/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-of-compute-in-mid-2026-report-claims-753013/)
+- [Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training](https://foorilla.com/media/items/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training-753048/)
+- [Android Developer Verification Goes Global in January 2027: What Changes for App Installs](https://foorilla.com/media/items/android-developer-verification-goes-global-in-january-2027-what-changes-for-app-installs-753004/)
+- [Reusable skills for EEG analysis with AI agents](https://foorilla.com/research/papers/reusable-skills-for-eeg-analysis-with-ai-agents-447136/)
+- [A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar](https://foorilla.com/research/papers/a-review-of-interpretable-ai-for-anti-jamming-and-clutter-suppression-in-digital-array-radar-447126/)
+- [AWS SBG at Lokmanya Tilak College of Engineering](https://foorilla.com/meet/organizers/aws-sbg-at-lokmanya-tilak-college-of-engineering-10347/)
+- [Taxa Developer Office Hours](https://foorilla.com/meet/events/taxa-developer-office-hours-4-57802/)
+- [AI & Society | New Year 2027 | Run Walk Coffee Club 🏃‍♀️☕🥐 (BNE)](https://foorilla.com/meet/events/ai-society-new-year-2027-run-walk-coffee-club-bne-47694/)
+- [AI & Society — Australia](https://foorilla.com/meet/organizers/ai-society-australia-13250/)
+- [Feed Forward: A Brunch for LLM Enthusiasts](https://foorilla.com/meet/events/feed-forward-a-brunch-for-llm-enthusiasts-2-60628/)
+- [AI, Art & Vibecoding - StrangeNew.World (Online Only, not @310)](https://foorilla.com/meet/events/ai-art-vibecoding-strangenewworld-310-coffee-29-49501/)
+- [AI, Art & Vibecoding - StrangeNew.World](https://foorilla.com/meet/organizers/ai-art-vibecoding-strangenewworld-6381/)
+- [Monthly Online AI Networking Meetup](https://foorilla.com/meet/events/monthly-online-ai-networking-meetup-60644/)
+- [AI Learners Club](https://foorilla.com/meet/organizers/ai-learners-club-8367/)
+- [Tsinghua University 10,557 [Org]](https://foorilla.com/entities/21218/)
+- [Shanghai Jiao Tong University 7,635 [Org]](https://foorilla.com/entities/21401/)
+- [Peking University 7,237 [Org]](https://foorilla.com/entities/21277/)
+- [Zhejiang University 7,093 [Org]](https://foorilla.com/entities/21339/)
+- [Nanyang Technological University 6,016 [Org]](https://foorilla.com/entities/11820/)
+
+## github.com
+https://github.com/vanshb03/New-Grad-2027
+
+- [Developer articles](https://github.com/resources/articles)
+- [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [2027-graduates](https://github.com/topics/2027-graduates)
+- [university](https://github.com/topics/university)
+- [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
 
 ## www.naukri.com
 https://www.naukri.com/software-engineer-jobs-in-hyderabad
@@ -1193,6 +1113,81 @@ https://www.naukri.com/software-engineer-jobs-in-hyderabad
 - [software engineer Jobs](https://www.naukri.com/software-engineer-jobs)
 
 ## www.naukri.com
+https://www.naukri.com/software-engineer-jobs-in-bangalore
+
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-311226914808)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-311226923713)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-311226914854)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-311226914838)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-18-to-23-years-311226914862)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-311226914974)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-311226914853)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914813)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914843)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-311226923720)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914800)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-6-to-11-years-311226914859)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914868)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914914)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226923724)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-10-years-311226915022)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226915023)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914818)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-311226914900)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-311226914860)
+- [Software Development Engineer Jobs In Delhi NCR](https://www.naukri.com/software-development-engineer-jobs-in-delhi-ncr)
+- [Software Engineer 2 Jobs In Delhi NCR](https://www.naukri.com/software-engineer-2-jobs-in-delhi-ncr)
+- [Software Test Engineer Jobs In Delhi NCR](https://www.naukri.com/software-test-engineer-jobs-in-delhi-ncr)
+- [Software Developer Jobs In Delhi NCR](https://www.naukri.com/software-developer-jobs-in-delhi-ncr)
+- [Software Engineering Developer Jobs In Delhi NCR](https://www.naukri.com/software-engineering-developer-jobs-in-delhi-ncr)
+- [Python Software Developer Jobs In Delhi NCR](https://www.naukri.com/python-software-developer-jobs-in-delhi-ncr)
+- [System Engineer Jobs In Delhi NCR](https://www.naukri.com/system-engineer-jobs-in-delhi-ncr)
+- [IT Software Engineer Jobs In Delhi NCR](https://www.naukri.com/it-software-engineer-jobs-in-delhi-ncr)
+- [Software Engineer 1 Jobs In Delhi NCR](https://www.naukri.com/software-engineer-1-jobs-in-delhi-ncr)
+- [Software Engineer 3 Jobs In Delhi NCR](https://www.naukri.com/software-engineer-3-jobs-in-delhi-ncr)
+- [Software Development Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-development-engineer-jobs-in-hyderabad-secunderabad)
+- [Software Engineer 2 Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineer-2-jobs-in-hyderabad-secunderabad)
+- [Software Test Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-test-engineer-jobs-in-hyderabad-secunderabad)
+- [Software Developer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-developer-jobs-in-hyderabad-secunderabad)
+- [Software Engineering Developer Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineering-developer-jobs-in-hyderabad-secunderabad)
+- [Python Software Developer Jobs In Hyderabad Secunderabad](https://www.naukri.com/python-software-developer-jobs-in-hyderabad-secunderabad)
+- [System Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/system-engineer-jobs-in-hyderabad-secunderabad)
+- [IT Software Engineer Jobs In Hyderabad Secunderabad](https://www.naukri.com/it-software-engineer-jobs-in-hyderabad-secunderabad)
+- [Software Engineer 1 Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineer-1-jobs-in-hyderabad-secunderabad)
+- [Software Engineer 3 Jobs In Hyderabad Secunderabad](https://www.naukri.com/software-engineer-3-jobs-in-hyderabad-secunderabad)
+- [Software Development Engineer Jobs In Mumbai](https://www.naukri.com/software-development-engineer-jobs-in-mumbai)
+- [Software Engineer 2 Jobs In Mumbai](https://www.naukri.com/software-engineer-2-jobs-in-mumbai)
+- [Software Test Engineer Jobs In Mumbai](https://www.naukri.com/software-test-engineer-jobs-in-mumbai)
+- [Software Developer Jobs In Mumbai](https://www.naukri.com/software-developer-jobs-in-mumbai)
+- [Software Engineering Developer Jobs In Mumbai](https://www.naukri.com/software-engineering-developer-jobs-in-mumbai)
+- [Python Software Developer Jobs In Mumbai](https://www.naukri.com/python-software-developer-jobs-in-mumbai)
+- [System Engineer Jobs In Mumbai](https://www.naukri.com/system-engineer-jobs-in-mumbai)
+- [IT Software Engineer Jobs In Mumbai](https://www.naukri.com/it-software-engineer-jobs-in-mumbai)
+- [Software Engineer 1 Jobs In Mumbai](https://www.naukri.com/software-engineer-1-jobs-in-mumbai)
+- [Software Engineer 3 Jobs In Mumbai](https://www.naukri.com/software-engineer-3-jobs-in-mumbai)
+- [Software Development Engineer Jobs In Chennai](https://www.naukri.com/software-development-engineer-jobs-in-chennai)
+- [Software Engineer 2 Jobs In Chennai](https://www.naukri.com/software-engineer-2-jobs-in-chennai)
+- [Software Test Engineer Jobs In Chennai](https://www.naukri.com/software-test-engineer-jobs-in-chennai)
+- [Software Developer Jobs In Chennai](https://www.naukri.com/software-developer-jobs-in-chennai)
+- [Software Engineering Developer Jobs In Chennai](https://www.naukri.com/software-engineering-developer-jobs-in-chennai)
+- [Python Software Developer Jobs In Chennai](https://www.naukri.com/python-software-developer-jobs-in-chennai)
+- [System Engineer Jobs In Chennai](https://www.naukri.com/system-engineer-jobs-in-chennai)
+- [IT Software Engineer Jobs In Chennai](https://www.naukri.com/it-software-engineer-jobs-in-chennai)
+- [Software Engineer 1 Jobs In Chennai](https://www.naukri.com/software-engineer-1-jobs-in-chennai)
+- [Software Engineer 3 Jobs In Chennai](https://www.naukri.com/software-engineer-3-jobs-in-chennai)
+- [Software Development Engineer Jobs](https://www.naukri.com/software-development-engineer-jobs)
+- [Software Engineer 2 Jobs](https://www.naukri.com/software-engineer-2-jobs)
+- [Software Test Engineer Jobs](https://www.naukri.com/software-test-engineer-jobs)
+- [Software Developer Jobs](https://www.naukri.com/software-developer-jobs)
+- [Software Engineering Developer Jobs](https://www.naukri.com/software-engineering-developer-jobs)
+- [Python Software Developer Jobs](https://www.naukri.com/python-software-developer-jobs)
+- [System Engineer Jobs](https://www.naukri.com/system-engineer-jobs)
+- [IT Software Engineer Jobs](https://www.naukri.com/it-software-engineer-jobs)
+- [Software Engineer 1 Jobs](https://www.naukri.com/software-engineer-1-jobs)
+- [Software Engineer 3 Jobs](https://www.naukri.com/software-engineer-3-jobs)
+- [software engineer Jobs](https://www.naukri.com/software-engineer-jobs)
+
+## www.naukri.com
 https://www.naukri.com/software-engineer-jobs-in-gurgaon
 
 - [Software Engineer (Evergreen)](https://www.naukri.com/job-listings-software-engineer-evergreen-cisco-gurugram-10-to-15-years-130826500011)
@@ -1206,8 +1201,6 @@ https://www.naukri.com/software-engineer-jobs-in-gurgaon
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-3-to-8-years-301226919802)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-3-to-8-years-311226914993)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-3-to-8-years-301226919527)
-- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-281226904923)
-- [Software Engineer](https://www.naukri.com/job-listings-software-engineer-alight-noida-gurugram-chennai-2-to-4-years-241226028419)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-311226914952)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-311226914527)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-3-to-8-years-311226914516)
@@ -1215,6 +1208,8 @@ https://www.naukri.com/software-engineer-jobs-in-gurgaon
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-7-to-12-years-301226919769)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-7-to-12-years-301226920221)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-7-to-12-years-311226914935)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-311226923695)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-311226923694)
 - [Software Development Engineer Jobs In Bangalore](https://www.naukri.com/software-development-engineer-jobs-in-bangalore)
 - [Software Engineer 2 Jobs In Bangalore](https://www.naukri.com/software-engineer-2-jobs-in-bangalore)
 - [Software Test Engineer Jobs In Bangalore](https://www.naukri.com/software-test-engineer-jobs-in-bangalore)
@@ -1284,18 +1279,18 @@ https://www.naukri.com/software-engineer-jobs-in-noida
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-visitpay-noida-7-to-10-years-050925501108)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-scout-incorporation-noida-gurugram-delhi-ncr-1-to-5-years-281226010192)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-noida-0-to-1-years-291226016725)
+- [Software Engineer](https://www.naukri.com/job-listings-software-engineer-neotechie-private-limited-noida-0-to-5-years-211026501212)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-intrics-solutions-noida-3-to-5-years-271226003879)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-my-analytics-school-noida-2-to-7-years-281226501551)
-- [Software Engineer](https://www.naukri.com/job-listings-software-engineer-idemia-group-noida-3-to-5-years-311226501214)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-ntt-data-inc-noida-chennai-bengaluru-5-to-6-years-151226024241)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-noida-5-to-10-years-171226920159)
-- [Software Engineer - C++ / HPC / GPU Computing](https://www.naukri.com/job-listings-software-engineer-c-hpc-gpu-computing-zettabolt-technologies-noida-2-to-7-years-161226501602)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-pitney-bowes-india-pvt-ltd-noida-2-to-4-years-311226502020)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-r1-rcm-global-private-limited-noida-2-to-4-years-241226927148)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-r1-rcm-global-private-limited-noida-3-to-8-years-171226934492)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-noida-3-to-8-years-171226920046)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-alight-noida-gurugram-chennai-2-to-4-years-241226028419)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-noida-5-to-10-years-311226914451)
+- [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-noida-15-to-20-years-151226920976)
 - [Custom Software Engineer](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-noida-12-to-17-years-091226913043)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-thales-india-pvt-ltd-noida-5-to-10-years-220426501273)
 - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-r1-rcm-global-private-limited-noida-7-to-10-years-241226927145)
@@ -1410,17 +1405,23 @@ https://hirist.tech/
 - [Google Cloud Platform](https://www.hirist.com/k/google-cloud-platform-jobs)
 - [IT Infrastructure](https://www.hirist.com/k/it-infrastructure-jobs)
 
+## www.foundit.in
+https://www.foundit.in/srp/results?query=software+engineer
+
+- [Software Testing](https://www.foundit.in/search/software-testing-jobs)
+- [Electrical Engineering](https://www.foundit.in/search/electrical-engineering-jobs)
+
 ## wellfound.com
 https://wellfound.com/location/india
 
-- [Software Engineer](https://wellfound.com/jobs/5463552-software-engineer)
-- [Junior QA Engineer](https://wellfound.com/jobs/4875063-junior-qa-engineer)
-- [Founder's Office: Chief Technology Officer (CTO) - Gandiva.ai + Colosseum](https://wellfound.com/jobs/4779087-founder-s-office-chief-technology-officer-cto-gandiva-ai-colosseum)
-- [Founder's Office: GTM Engineer](https://wellfound.com/jobs/5298659-founder-s-office-gtm-engineer)
-- [Design Engineer (UI/UX + Front-end) - Gandiva.ai + Colosseum](https://wellfound.com/jobs/5269068-design-engineer-ui-ux-front-end-gandiva-ai-colosseum)
 - [Founding Mobile Application Architect – React Native & Cross-Platform Mobile Systems | On-Device AI | 15+ Years | Equity Only](https://wellfound.com/jobs/5376884-founding-mobile-application-architect-react-native-cross-platform-mobile-systems-on-device-ai-15-years-equity-only)
 - [Founding Frontend Engineer - React.js & TypeScript | 10+ Years | Equity Only (Gurugram, Sector39)](https://wellfound.com/jobs/4824377-founding-frontend-engineer-react-js-typescript-10-years-equity-only-gurugram-sector39)
 - [Founding Backend Engineer – Python / Node.js | Enterprise Platform Architecture | 12+ Years | Equity Only](https://wellfound.com/jobs/5376862-founding-backend-engineer-python-node-js-enterprise-platform-architecture-12-years-equity-only)
+- [Founder's Office: Chief Technology Officer (CTO) - Gandiva.ai + Colosseum](https://wellfound.com/jobs/4779087-founder-s-office-chief-technology-officer-cto-gandiva-ai-colosseum)
+- [Founder's Office: GTM Engineer](https://wellfound.com/jobs/5298659-founder-s-office-gtm-engineer)
+- [Design Engineer (UI/UX + Front-end) - Gandiva.ai + Colosseum](https://wellfound.com/jobs/5269068-design-engineer-ui-ux-front-end-gandiva-ai-colosseum)
+- [Software Engineer](https://wellfound.com/jobs/5463552-software-engineer)
+- [Junior QA Engineer](https://wellfound.com/jobs/4875063-junior-qa-engineer)
 - [Payments Engineer - Offline Fintech](https://wellfound.com/jobs/3833419-payments-engineer-offline-fintech)
 - [Founding Engineer - Backend and Data](https://wellfound.com/jobs/5431675-founding-engineer-backend-and-data)
 - [Distinguished Machine Learning Scientist, LLM Post-Training](https://wellfound.com/jobs/5153964-distinguished-machine-learning-scientist-llm-post-training)
@@ -1437,11 +1438,13 @@ https://wellfound.com/location/india
 - [Data Engineer, Capable of Creating an AI Model](https://wellfound.com/jobs/5385745-data-engineer-capable-of-creating-an-ai-model)
 - [Full-Stack Engineer, Capable of Creating an AI Model](https://wellfound.com/jobs/5385743-full-stack-engineer-capable-of-creating-an-ai-model)
 - [AI Research Scientist, Capable of Creating an AI Model](https://wellfound.com/jobs/5385740-ai-research-scientist-capable-of-creating-an-ai-model)
-- [ASP.NET Developer Remote](https://wellfound.com/role/r/asp.net-developer)
-- [Mainframe Developer Remote](https://wellfound.com/role/r/mainframe-developer)
-- [Full Stack Engineer Remote](https://wellfound.com/role/r/full-stack-engineer)
-- [Machine Learning Engineer Remote](https://wellfound.com/role/r/machine-learning-engineer)
-- [Security Engineer Remote](https://wellfound.com/role/r/security-engineer)
+- [Solana Developer Remote](https://wellfound.com/role/r/solana-developer)
+- [Tableau Developer Remote](https://wellfound.com/role/r/tableau-developer)
+- [SaaS Developer Remote](https://wellfound.com/role/r/saas-developer)
+- [Infrastructure Engineer Remote](https://wellfound.com/role/r/infrastructure-engineer)
+- [D3 JS Developer Remote](https://wellfound.com/role/r/d3-js-developer)
+- [Lead Engineer Remote](https://wellfound.com/role/r/lead-engineer)
+- [Go Developer Remote](https://wellfound.com/role/r/go-developer)
 - [Junior Software Engineer Jobs](https://wellfound.com/job-collections/junior-software-engineer-jobs)
 - [Remote Software Engineer Jobs](https://wellfound.com/role/r/software-engineer)
 - [Software Engineer Jobs](https://wellfound.com/role/software-engineer)
@@ -1452,12 +1455,6 @@ https://wellfound.com/location/india
 - [Frontend Developer Jobs in New York City](https://wellfound.com/role/l/frontend-engineer/new-york)
 - [Frontend Developer Jobs in Los Angeles](https://wellfound.com/role/l/frontend-engineer/los-angeles)
 
-## www.foundit.in
-https://www.foundit.in/srp/results?query=software+engineer
-
-- [Software Testing](https://www.foundit.in/search/software-testing-jobs)
-- [Electrical Engineering](https://www.foundit.in/search/electrical-engineering-jobs)
-
 ## www.postman.com
 https://www.postman.com/company/careers/
 
@@ -1465,6 +1462,11 @@ https://www.postman.com/company/careers/
 
 ## www.flipkartcareers.com
 https://www.flipkartcareers.com/
+
+- no job-looking links found (open pages/ file to check)
+
+## careers.cred.club
+https://careers.cred.club/
 
 - no job-looking links found (open pages/ file to check)
 
@@ -1478,16 +1480,19 @@ https://www.zepto.com/careers
 
 - no job-looking links found (open pages/ file to check)
 
-## careers.cred.club
-https://careers.cred.club/
+## jobs.lever.co
+https://jobs.lever.co/meesho
 
-- no job-looking links found (open pages/ file to check)
-
-## www.freshworks.com
-https://www.freshworks.com/company/careers/
-
-- [Freshworks Platform](https://www.freshworks.com/platform/)
-- [Freshworks AI](https://www.freshworks.com/platform/ai-capability/)
+- [AI Services](https://jobs.lever.co/meesho?department=AI+Services)
+- [AI Services](https://jobs.lever.co/meesho?department=AI+Services&team=AI+Services)
+- [Commerce Platform](https://jobs.lever.co/meesho?department=Commerce+Platform)
+- [Data Engineering](https://jobs.lever.co/meesho?department=Tech&team=Data+Engineering)
+- [Infrastructure](https://jobs.lever.co/meesho?department=Tech&team=Infrastructure)
+- [Software Development Engineer III DataOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8)
+- [Automation Lead EngineerOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/e76198e4-cf6f-44c4-94bc-5cddca50ecf2)
+- [Security Engineer III - Infra SecurityOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/9b5a5436-cdc3-4bcd-8e5e-b7294af185d5)
+- [Security Engineer IVOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/f4e2e8e1-6863-4fe0-85fb-7840189cad3f)
+- [Software Development Engineer III DevOpsOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7)
 
 ## relocate.me
 https://relocate.me/search?query=software+engineer
@@ -1495,6 +1500,12 @@ https://relocate.me/search?query=software+engineer
 - [Software Engineer (Java) - Warehouse Automation in Amsterdam](https://relocate.me/netherlands/amsterdam/picnic/software-engineer-java-warehouse-automation-10314)
 - [Software Engineer - Consumer Products in Amsterdam](https://relocate.me/netherlands/amsterdam/picnic/software-engineer-consumer-products-10256)
 - [Forward Deployed Engineer in London](https://relocate.me/united-kingdom/london/anthropic/forward-deployed-engineer-10777)
+
+## www.freshworks.com
+https://www.freshworks.com/company/careers/
+
+- [Freshworks Platform](https://www.freshworks.com/platform/)
+- [Freshworks AI](https://www.freshworks.com/platform/ai-capability/)
 
 ## swissdevjobs.ch
 https://swissdevjobs.ch/jobs
@@ -1553,29 +1564,15 @@ https://berlinstartupjobs.com/engineering/
 - [Swift Developer](https://berlinstartupjobs.com/skill-areas/swift-developer/)
 - [Fullstack Entwickler (m/w/d) SaaS-Lösung](https://berlinstartupjobs.com/engineering/fullstack-entwickler-m-w-d-saas-losung-mendato-gmbh/)
 
-## jobs.lever.co
-https://jobs.lever.co/meesho
-
-- [AI Services](https://jobs.lever.co/meesho?department=AI+Services)
-- [AI Services](https://jobs.lever.co/meesho?department=AI+Services&team=AI+Services)
-- [Commerce Platform](https://jobs.lever.co/meesho?department=Commerce+Platform)
-- [Data Engineering](https://jobs.lever.co/meesho?department=Tech&team=Data+Engineering)
-- [Infrastructure](https://jobs.lever.co/meesho?department=Tech&team=Infrastructure)
-- [Software Development Engineer III DataOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8)
-- [Automation Lead EngineerOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/e76198e4-cf6f-44c4-94bc-5cddca50ecf2)
-- [Security Engineer III - Infra SecurityOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/9b5a5436-cdc3-4bcd-8e5e-b7294af185d5)
-- [Security Engineer IVOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/f4e2e8e1-6863-4fe0-85fb-7840189cad3f)
-- [Software Development Engineer III DevOpsOn-site — Full Time EmployeeBangalore, Karnataka](https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7)
-
 ## www.eurotechjobs.com
 https://www.eurotechjobs.com/
 
 - [AI](https://www.eurotechjobs.com/jobs/ai_engineer)
 - [Developer](https://www.eurotechjobs.com/jobs/developer)
 - [Web Developer](https://www.eurotechjobs.com/jobs/web_developer)
-- [Sweden (10)](https://www.eurotechjobs.com/jobs/sweden)
+- [Sweden (7)](https://www.eurotechjobs.com/jobs/sweden)
 - [C# Developer (25)](https://www.eurotechjobs.com/jobs/c_sharp_developer)
-- [Embedded Software Engineer (33)](https://www.eurotechjobs.com/jobs/embedded_software_engineer)
+- [Embedded Software Engineer (32)](https://www.eurotechjobs.com/jobs/embedded_software_engineer)
 - [Machine Learning (24)](https://www.eurotechjobs.com/jobs/machine_learning)
 - [Mobile Developer (9)](https://www.eurotechjobs.com/jobs/mobile_developer)
 - [PHP Developer (6)](https://www.eurotechjobs.com/jobs/php_developer)
